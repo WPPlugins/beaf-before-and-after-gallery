@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: BEAF - Before and After Gallery Lite\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2020-01-26 07:09+0000\n"
+"POT-Creation-Date: 2020-02-02 11:35+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -15,11 +15,11 @@ msgstr ""
 "X-Generator: Loco https://localise.biz/\n"
 "X-Loco-Version: 2.3.1; wp-5.3.2"
 
-#: metabox/metabox-function.php:28
+#: metabox/metabox-function.php:33
 msgid "Add After Image"
 msgstr ""
 
-#: metabox/metabox-function.php:21
+#: metabox/metabox-function.php:26
 msgid "Add Before Image"
 msgstr ""
 
@@ -31,11 +31,11 @@ msgstr ""
 msgid "Add New Gallery"
 msgstr ""
 
-#: metabox/metabox-function.php:29
+#: metabox/metabox-function.php:34
 msgid "Add your after image"
 msgstr ""
 
-#: metabox/metabox-function.php:22
+#: metabox/metabox-function.php:27
 msgid "Add your before image "
 msgstr ""
 
@@ -86,7 +86,7 @@ msgstr ""
 msgid "No gallery found."
 msgstr ""
 
-#: metabox/metabox-function.php:35
+#: metabox/metabox-function.php:55
 msgid "Orientation Style"
 msgstr ""
 
@@ -94,7 +94,7 @@ msgstr ""
 msgid "Search Galleries"
 msgstr ""
 
-#: admin/bafg-admin.php:30 metabox/metabox-function.php:50
+#: admin/bafg-admin.php:30 metabox/metabox-function.php:70
 msgid "Shortcode"
 msgstr ""
 

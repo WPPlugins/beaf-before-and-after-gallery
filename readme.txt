@@ -1,10 +1,10 @@
 === BEAF - Before and After Gallery for WordPress ===
 Contributors: psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
-Tags: before and after gallery, twentytwenty, gallery, jquery twentytwenty, image, slider, before image, after image
+Tags: before and after gallery,before-after-image before-after, twentytwenty, gallery, jquery twentytwenty, image, slider, before image, after image
 Requires at least: 4.2
 Tested up to: 5.3.2
 Requires PHP: 5.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
@@ -17,7 +17,7 @@ BEAF is a Before and After gallery plugin. You can showcase your before and afte
 To display the gallery, copy the gallery shortcode and paste it on the page or post.
 
 ### Demo link:
-<a href="https://codexqube.com/modules/beaf/" target="_blank">Visit Demo Website</a>
+<a href="https://themefic.com/modules/beaf/" target="_blank">Visit Demo Website</a>
 
 ### How It works:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/EijjXTimgDo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
@@ -36,3 +36,4 @@ To display the gallery, copy the gallery shortcode and paste it on the page or p
 
 == Changelog ==
 1.0.0
+1.0.1 - Updated core functions and small bug fixing

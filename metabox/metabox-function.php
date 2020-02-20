@@ -9,12 +9,17 @@ function bafg_custom_metabox(){
     
     /*
     * Metabox for BAFG
-    */
+    */    
 	$bafg_field = new_cmb2_box( array(
 		'id'            => 'bafg_metabox',
 		'title'         => esc_html__( 'Image Before After Focus', 'bafg' ),
 		'object_types'  => array( 'bafg' ), // Post type
 		'context'       => 'normal',
+	) );
+    
+    $bafg_field->add_field( array(
+		'id'         => 'bafg_before_after_method',
+        'type' => 'hidden',
 	) );
 
 	$bafg_field->add_field( array(
@@ -29,6 +34,21 @@ function bafg_custom_metabox(){
 		'desc'       => esc_html__( 'Add your after image', 'bafg' ),
 		'id'         => 'bafg_after_image',
 		'type'       => 'file',
+	) );
+    
+    $bafg_field->add_field( array(
+		'id'         => 'bafg_before_after_image',
+		'type'       => 'hidden',
+	) );
+    
+    $bafg_field->add_field( array(
+		'id'         => 'bafg_filter_style',
+		'type'       => 'hidden',
+	) );
+    
+    $bafg_field->add_field( array(
+		'id'         => 'bafg_filter_apply',
+		'type'       => 'hidden',
 	) );
     
     $bafg_field->add_field( array(

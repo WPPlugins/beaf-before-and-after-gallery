@@ -1,11 +1,11 @@
 <?php
 /**
  * Plugin Name: BEAF - Before and After Gallery for WordPress
- * Plugin URI: https://codexqube.com/
+ * Plugin URI: https://themefic.com/
  * Description: Before and After Gallery is a wonderfull plugin for WordPress website. You can show an image before editing and after editing within a section. It's very easy to use.
- * Version: 1.0
- * Author: codexQube
- * Author URI: https://codexqube.com/
+ * Version: 1.0.1
+ * Author: Themefic
+ * Author URI: https://themefic.com/
  * License: GPL-2.0+
  * License URI: http://www.gnu.org/licenses/gpl-2.0.txt
  * Text Domain: bafg
@@ -116,12 +116,14 @@ class BAFG_Before_After_Gallery {
         $a_image = get_post_meta( $id, 'bafg_after_image', true);
 
         ob_start();
+        if(get_post_status($id) == 'publish' ) :
         ?>
         <div class="bafg-twentytwenty-container default" bafg-orientation="<?php echo esc_attr(get_post_meta( $id, 'bafg_image_styles', true)); ?>">
             <img src="<?php echo esc_url($b_image); ?>" alt="Image">
             <img src="<?php echo esc_url($a_image); ?>" alt="Image">
         </div>
         <?php
+        endif;
         return ob_get_clean();
     }
 
