@@ -1,0 +1,7 @@
+.twentytwenty-vertical .default .twentytwenty-before-label:before,
+.twentytwenty-vertical .default .twentytwenty-after-label:before {
+    padding: 0 !important
+}
+.twentytwenty-before-label, .twentytwenty-after-label{
+    background: none
+}
