@@ -57,16 +57,32 @@ function bafg_custom_columns_bimage($column_name, $id){
   	 $image_id = attachment_url_to_postid( $image_url );
   	 $before_image = wp_get_attachment_image( $image_id, 'thumbnail');
   	 echo $before_image;
-  }  
+  }
 }
 
 function bafg_custom_columns_aimage($column_name, $id){  
   if($column_name === 'aimage') {
-  	$image_url = get_post_meta(get_the_ID(), 'bafg_after_image', true);
-  	$image_id = attachment_url_to_postid( $image_url );
-  	$after_image = wp_get_attachment_image( $image_id, 'thumbnail');
-  	echo $after_image;
-  }  
+      
+      $bafg_before_after_method = !empty(get_post_meta(get_the_ID(), 'bafg_before_after_method', true)) ? get_post_meta($id, 'bafg_before_after_method', true) : 'method_1';
+      
+      if( is_plugin_active( 'before-and-after-gallery-pro/before-and-after-gallery-pro.php' ) ){
+          
+          if($bafg_before_after_method == 'method_2'){
+          
+              $image_url = get_post_meta(get_the_ID(), 'bafg_before_after_image', true);
+
+          }else{
+
+              $image_url = get_post_meta(get_the_ID(), 'bafg_after_image', true);
+          }
+      }else{
+          $image_url = get_post_meta(get_the_ID(), 'bafg_after_image', true);
+      }
+      
+  	 $image_id = attachment_url_to_postid( $image_url );
+  	 $after_image = wp_get_attachment_image( $image_id, 'thumbnail');
+  	 echo $after_image;
+  }
 }
 
 function bafg_custom_columns_shortcode($column_name, $id){  

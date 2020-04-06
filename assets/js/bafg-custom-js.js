@@ -8,5 +8,7 @@
             orientation: jQuery(this).attr('bafg-orientation'),
         });
     });
-
+    jQuery(window).load(function () {
+        jQuery(document).resize();
+    });
 })(jQuery);

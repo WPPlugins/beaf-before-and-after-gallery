@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: BEAF - Before and After Gallery for WordPress
+ * Plugin Name: BEAF - Before and After Gallery
  * Plugin URI: https://themefic.com/
  * Description: Before and After Gallery is a wonderfull plugin for WordPress website. You can show an image before editing and after editing within a section. It's very easy to use.
- * Version: 1.0.1
+ * Version: 1.0.2
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -20,10 +20,7 @@ if (!defined('ABSPATH')) {
 class BAFG_Before_After_Gallery {
     
     public function __construct(){
-        
-        define('BAFG_DIR', plugin_dir_url( __FILE__ ));
-	    define('BAFG_DIR_PATH', plugin_dir_path( __FILE__ ));
-        
+                
         /*
         * Enqueue css and js for BAFG
         */
@@ -55,20 +52,19 @@ class BAFG_Before_After_Gallery {
     */
     public function bafg_image_before_after_foucs_scripts() {
         
-        wp_enqueue_style( 'foundation', BAFG_DIR . 'assets/css/foundation.css'); 
-        wp_enqueue_style( 'bafg_twentytwenty', BAFG_DIR . 'assets/css/twentytwenty.css'); 
-        wp_enqueue_style( 'bafg-style', BAFG_DIR . 'assets/css/bafg-style.css'); 
+        wp_enqueue_style( 'bafg_twentytwenty', plugin_dir_url( __FILE__ ) . 'assets/css/twentytwenty.css'); 
+        wp_enqueue_style( 'bafg-style', plugin_dir_url( __FILE__ ) . 'assets/css/bafg-style.css'); 
 
-        wp_enqueue_script( 'bafg_event_move', BAFG_DIR . 'assets/js/jquery.event.move.js', array('jquery'), null, true );
-        wp_enqueue_script( 'bafg_twentytwenty', BAFG_DIR . 'assets/js/jquery.twentytwenty.js', array('jquery'), null, true );
-        wp_enqueue_script( 'bafg_custom_js', BAFG_DIR . 'assets/js/bafg-custom-js.js', array('jquery'), null, true );
+        wp_enqueue_script( 'bafg_event_move', plugin_dir_url( __FILE__ ) . 'assets/js/jquery.event.move.js', array('jquery'), null, true );
+        wp_enqueue_script( 'bafg_twentytwenty', plugin_dir_url( __FILE__ ) . 'assets/js/jquery.twentytwenty.js', array('jquery'), null, true );
+        wp_enqueue_script( 'bafg_custom_js', plugin_dir_url( __FILE__ ) . 'assets/js/bafg-custom-js.js', array('jquery'), null, true );
     }
     
     //Enqueue script in admin area
     public function bafg_admin_enqueue_scripts(){
-        wp_enqueue_script( 'custom_js', BAFG_DIR . 'assets/js/bafg-script.js', array('jquery'), null, true );
+        wp_enqueue_script( 'custom_js', plugin_dir_url( __FILE__ ) . 'assets/js/bafg-script.js', array('jquery'), null, true );
 
-        wp_enqueue_style('bafg_admin_style', BAFG_DIR . 'assets/css/bafg-admin-style.css');
+        wp_enqueue_style('bafg_admin_style', plugin_dir_url( __FILE__ ) . 'assets/css/bafg-admin-style.css');
     }
     
     //register post type
