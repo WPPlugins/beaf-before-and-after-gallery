@@ -2,9 +2,9 @@
 Contributors: psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
 Tags: before and after gallery,before-after-image before-after, twentytwenty, gallery, jquery twentytwenty, image, slider, before image, after image
 Requires at least: 4.2
-Tested up to: 5.3.2
+Tested up to: 5.4
 Requires PHP: 5.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 
@@ -37,4 +37,5 @@ To display the gallery, copy the gallery shortcode and paste it on the page or p
 == Changelog ==
 1.0.0
 1.0.1 - Updated core functions and small bug fixing
-1.0.2 - Updated core functions, removed foundation.css framework
+1.0.2 - Updated core functions
+1.0.3 - Updated core functions,wordpress 5.4 version compititablity

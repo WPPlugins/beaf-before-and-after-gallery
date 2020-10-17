@@ -1,7 +1,13 @@
 .twentytwenty-vertical .default .twentytwenty-before-label:before,
 .twentytwenty-vertical .default .twentytwenty-after-label:before {
-    padding: 0 !important
+    padding: 0 !important;
 }
 .twentytwenty-before-label, .twentytwenty-after-label{
     background: none
+}
+.twentytwenty-vertical .twentytwenty-before-label:before, .twentytwenty-vertical .twentytwenty-after-label:before {
+    width: 120px !important;
+    left: 0 !important;
+    right: 0 !important;
+    margin: 0 auto !important;
 }
