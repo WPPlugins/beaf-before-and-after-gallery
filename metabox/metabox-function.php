@@ -9,10 +9,10 @@ function bafg_custom_metabox(){
     
     /*
     * Metabox for BAFG
-    */    
+    */
 	$bafg_field = new_cmb2_box( array(
 		'id'            => 'bafg_metabox',
-		'title'         => esc_html__( 'Image Before After Focus', 'bafg' ),
+		'title'         => esc_html__( 'Before and After Image', 'bafg' ),
 		'object_types'  => array( 'bafg' ), // Post type
 		'context'       => 'normal',
 	) );
@@ -20,6 +20,12 @@ function bafg_custom_metabox(){
     $bafg_field->add_field( array(
 		'id'         => 'bafg_before_after_method',
         'type' => 'hidden',
+	) );
+    
+    $bafg_field->add_field( array(
+		'name'       => '',
+		'id'         => 'bafg_pro_feature1',
+		'type'             => 'radio',
 	) );
 
 	$bafg_field->add_field( array(
@@ -52,6 +58,18 @@ function bafg_custom_metabox(){
 	) );
     
     $bafg_field->add_field( array(
+		'name'       => '',
+		'id'         => 'bafg_pro_feature2',
+		'type'             => 'radio',
+	) );
+    
+    $bafg_field->add_field( array(
+		'name'       => '',
+		'id'         => 'bafg_pro_feature3',
+		'type'             => 'radio',
+	) );
+    
+    $bafg_field->add_field( array(
 		'name'       => esc_html__( 'Orientation Style', 'bafg' ),
 		'id'         => 'bafg_image_styles',
 		'type'             => 'radio',
@@ -60,6 +78,12 @@ function bafg_custom_metabox(){
             'vertical' => '<img src="'.plugin_dir_url( __FILE__ ).'../assets/image/v.jpg" />',
             'horizontal' => '<img src="'.plugin_dir_url( __FILE__ ).'../assets/image/h.jpg" />',
         ),
+	) );
+
+    $bafg_field->add_field( array(
+		'name'       => '',
+		'id'         => 'bafg_pro_feature4',
+		'type'             => 'radio',
 	) );
     
     /*

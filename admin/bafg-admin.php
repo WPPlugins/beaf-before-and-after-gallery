@@ -33,7 +33,7 @@ function bafg_custom_columns($columns) {
       'date' => __( 'Date' )
    );
   return $columns;
-}  
+}
 
 function bafg_custom_columns_bimage($column_name, $id){  
   if($column_name === 'bimage') {

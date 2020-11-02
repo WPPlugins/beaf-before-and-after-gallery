@@ -3,7 +3,7 @@
  * Plugin Name: BEAF - Before and After Gallery for WordPress
  * Plugin URI: https://themefic.com/
  * Description: Before and After Gallery is a wonderfull plugin for WordPress website. You can show an image before editing and after editing within a section. It's very easy to use.
- * Version: 1.0.3
+ * Version: 1.0.4
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -45,6 +45,12 @@ class BAFG_Before_After_Gallery {
         * Adding shortcode for bafg
         */
         add_shortcode('bafg', array( $this, 'bafg_post_shortcode' ));
+        
+        /*
+        * Adding submenu page
+        */
+        add_action('admin_menu', array( $this, 'bafg_register_submenu_page' ) );
+        
     }
     
     /*
@@ -90,6 +96,19 @@ class BAFG_Before_After_Gallery {
                 'supports' => array('title'),
                 'menu_icon'  => 'dashicons-format-gallery'
             )
+        );
+    }
+    
+    /*
+    * Submenu page
+    */
+    function bafg_register_submenu_page() {
+        add_submenu_page(
+            'edit.php?post_type=bafg',
+            'Go Pro',
+            '<span class="bafg-pro-link">★ Go Pro</span>',
+            'manage_options',
+            'https://psdtowpservice.com/beaf-pro/'
         );
     }
     
