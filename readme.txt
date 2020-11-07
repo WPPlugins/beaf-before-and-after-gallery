@@ -4,7 +4,7 @@ Tags: before and after gallery,before-after-image before-after, twentytwenty, ga
 Requires at least: 4.2
 Tested up to: 5.4
 Requires PHP: 5.4
-Stable tag: 1.0.4
+Stable tag: 2.0.0
 License: GPL-2.0+
 License URI: http://www.gnu.org/licenses/gpl-2.0.txt
 

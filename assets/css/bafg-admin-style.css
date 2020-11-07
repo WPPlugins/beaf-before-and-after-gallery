@@ -7,7 +7,8 @@
 }
 
 #bafg_display_shortcode {
-    margin: 10px 0
+    margin: 10px 0;
+    width: 100%
 }
 
 /*
@@ -95,11 +96,126 @@
     border-radius: 4px;
     color: #fff
 }
-.bafg-tooltip:hover .bafg-tooltip-info{
+
+.bafg-tooltip:hover .bafg-tooltip-info {
     display: block;
 }
 
 .bafg-pro-link {
     color: #ca4a1f;
     font-weight: bold
+}
+
+/* Style the tab */
+.bafg-tab {
+    overflow: hidden;
+    border: 1px solid #ccc;
+    border-bottom: 0;
+    background-color: #0652DD;
+}
+
+/* Style the buttons inside the tab */
+.bafg-tab a {
+    background-color: inherit;
+    float: left;
+    border-right: 1px solid #fff;
+    outline: none;
+    cursor: pointer;
+    padding: 14px 16px;
+    transition: 0.3s;
+    font-size: 17px;
+    color: #fff
+}
+
+.bafg-tab a:last-child {
+    border-right: 0
+}
+
+/* Change background color of buttons on hover */
+.bafg-tab a:hover {
+    background-color: #fff;
+    color: #444
+}
+
+/* Create an active/current tablink class */
+.bafg-tab a.active {
+    background-color: #fff;
+    color: #444
+}
+
+/* Style the tab content */
+.bafg-tabcontent {
+    display: none;
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    border-top: none;
+}
+
+.bafg-tabcontent .bafg-option-label {
+    width: 250px
+}
+
+#bafg_before_image_thumbnail, 
+#bafg_after_image_thumbnail {
+	max-width: 120px;
+	display: block;
+	margin-top: 5px;
+}
+
+.bafg-option-table tr {
+    border-bottom: 1px solid #ddd;
+    padding: 20px 0 !important;
+    display: block;
+}
+
+.bafg-option-label label {
+    font-weight: 600;
+}
+
+/* HIDE RADIO */
+input[name=bafg_image_styles] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* IMAGE STYLES */
+input[name=bafg_image_styles] + label img {
+    cursor: pointer;
+}
+
+/* CHECKED STYLES */
+input[name=bafg_image_styles]:checked + label img {
+    outline: 2px solid #0652DD;
+}
+
+ul.orientation-style li {
+    display: inline-block;
+    margin-left: 15px
+}
+
+.bafg_button {
+    border: 0;
+    padding: 8px 10px;
+    background: #0652DD;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    max-height: 35px;
+    transition: 0.5
+}
+
+.bafg_button:hover{
+    opacity: 0.9
+}
+
+.bafg-option-content input[type=text] {
+    padding: 7px;
+    border-radius: 4px;
+    height: 35px
+}
+
+.bafg-option-content p {
+    margin: 0;
 }

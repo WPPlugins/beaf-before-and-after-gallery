@@ -25,28 +25,125 @@ function bafgCopyShortcode() {
 
 }
 
-
-
-var methodhtml = '<div class="cmb-th"><label for="bafg_before_after_method">Before After Method</label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="" checked="checked" data-hash="2uo1aqacvlbg"> <label for="bafg_before_after_method1">Method 1 (Using 2 images)</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="" data-hash="2uo1aqacvlbg" disabled><label for="bafg_before_after_method2">Method 2 (Using 1 image) <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature! <br>You can make a slider using one image with an effect.</div></div></label></li></ul><p class="cmb2-metabox-description">Choose a method to make a before after slider using a single image or 2 images.</p></div>';
-
-var filterEffect = '<div class="cmb-th"><label for="bafg_filter_style">Select Filter Effect <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature! <br>If you use one image to make a slider, then you can use an effect.</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="" data-hash="4plpp5c3io20" data-conditional-id="" data-conditional-value="method_2" disabled> <label for="bafg_filter_style1">None</label></li><li><input type="radio" class="cmb2-option" name="" id="bafg_filter_style2" value="grayscale" data-hash="4plpp5c3io20" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_style2">Grayscale</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="blur" data-hash="4plpp5c3io20" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_style3">Blur</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="saturate" data-hash="4plpp5c3io20" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_style4">Saturate</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="sepia" data-hash="4plpp5c3io20" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_style5">Sepia</label></li></ul><p class="cmb2-metabox-description">Select a filtering effect to use on the before or after image.</p></div>';
-
-var filterImage = '<div class="cmb-th"><label for="bafg_filter_apply">Apply filter for <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="none" data-hash="1pqnspvshf88" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_apply1">None</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="apply_before" data-hash="1pqnspvshf88" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_apply2">Before Image</label></li><li><input type="radio" class="cmb2-option" name="" id="bafg_filter_apply3" value="apply_after" data-hash="1pqnspvshf88" data-conditional-id="bafg_before_after_method" data-conditional-value="method_2"> <label for="bafg_filter_apply3">After Image</label></li></ul><p class="cmb2-metabox-description">Filtering will applicable on selected image.</p></div>';
-
-var otherOptions = '<div class="cmb-row cmb-type-text cmb2-id-bafg-default-offset table-layout" data-fieldtype="text"><div class="cmb-th"><label for="bafg_default_offset">Default Offset <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><input type="text" class="regular-text" name="" id="" value="" data-hash="a70vapvtdac0"><p class="cmb2-metabox-description">How much of the before image is visible when the page loads. (ex: 0.7)</p></div></div><div class="cmb-row cmb-type-select cmb2-id-bafg-before-after-style" data-fieldtype="select"><div class="cmb-th"><label for="bafg_before_after_style">Select Style <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><select class="cmb2_select" name="" id="" data-hash="6aad2dk6s1r0"><option value="default" selected="selected">Default</option><option value="design-1">Style 1</option><option value="design-2">Style 2</option><option value="design-3">Style 3</option><option value="design-4">Style 4</option></select><p class="cmb2-metabox-description">Select a style for the before and after label.</p></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-custom-color" data-fieldtype="radio"><div class="cmb-th"><label for="bafg_custom_color">Use Custom Color <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list"><li><input type="radio" class="cmb2-option" name="" id="" value="yes" data-hash="3l8gpni7usb0"> <label for="bafg_custom_color1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="no" data-hash="3l8gpni7usb0"> <label for="bafg_custom_color2">No</label></li></ul><p class="cmb2-metabox-description">Use  custom color for before and after labels.</p></div></div><div class="cmb-row cmb-type-text cmb2-id-bafg-before-label table-layout" data-fieldtype="text"><div class="cmb-th"><label for="bafg_before_label">Before Label <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><input type="text" class="regular-text" name="" id="" value="Before" data-hash="4b4dn406fva0"><p class="cmb2-metabox-description">Set a custom label for the the title "Before".</p></div></div><div class="cmb-row cmb-type-text cmb2-id-bafg-after-label table-layout" data-fieldtype="text"><div class="cmb-th"><label for="bafg_after_label">After Label <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><input type="text" class="regular-text" name="" id="" value="After" data-hash="4ge3f94qu3k0"><p class="cmb2-metabox-description">Set a custom label for the title "After".</p></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-auto-slide" data-fieldtype="radio"><div class="cmb-th"><label for="bafg_auto_slide">Auto Slide <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="true" data-hash="4kttme4co2m0"> <label for="bafg_auto_slide1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="false" data-hash="4kttme4co2m0"> <label for="bafg_auto_slide2">No</label></li></ul><p class="cmb2-metabox-description">The before and after image will slide automatically.</p></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-move-slider-on-hover" data-fieldtype="radio" style="display: block;"><div class="cmb-th"><label for="bafg_move_slider_on_hover">Move slider on mouse hover? <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature! The slider handle will puse if you select "No".</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="yes" data-hash="7h4vskb74rc0" data-conditional-id="bafg_auto_slide" data-conditional-value="false"> <label for="bafg_move_slider_on_hover1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="no" data-hash="7h4vskb74rc0" data-conditional-id="bafg_auto_slide" data-conditional-value="false"> <label for="bafg_move_slider_on_hover2">No</label></li></ul></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-click-to-move" data-fieldtype="radio" style="display: block;"><div class="cmb-th"><label for="bafg_click_to_move">Click to Move <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list"><li><input type="radio" class="cmb2-option" name="" id="" value="yes" data-hash="1ceooh5oqj50" data-conditional-id="bafg_auto_slide" data-conditional-value="false"> <label for="bafg_click_to_move1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="no" data-hash="1ceooh5oqj50" data-conditional-id="bafg_auto_slide" data-conditional-value="false"> <label for="bafg_click_to_move2">No</label></li></ul><p class="cmb2-metabox-description">Allow a user to click (or tap) anywhere on the image to move the slider to that location.</p></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-slide-handle" data-fieldtype="radio"><div class="cmb-th"><label for="bafg_slide_handle">Disable Handle <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="yes" data-hash="6bpv70kp6fb0" data-conditional-id="bafg_auto_slide" data-conditional-value="true" disabled> <label for="bafg_slide_handle1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="no" data-hash="6bpv70kp6fb0" data-conditional-id="bafg_auto_slide" data-conditional-value="true"> <label for="bafg_slide_handle2">No</label></li></ul><p class="cmb2-metabox-description">Disable the slider handle.</p></div></div><div class="cmb-row cmb-type-radio cmb2-id-bafg-no-overlay" data-fieldtype="radio"><div class="cmb-th"><label for="bafg_no_overlay">Show Overlay <div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div></div></label></div><div class="cmb-td"><ul class="cmb2-radio-list cmb2-list">	<li><input type="radio" class="cmb2-option" name="" id="" value="yes" data-hash="1ub19vjcuho0"> <label for="bafg_no_overlay1">Yes</label></li><li><input type="radio" class="cmb2-option" name="" id="" value="no" data-hash="1ub19vjcuho0"> <label for="bafg_no_overlay2">No</label></li></ul><p class="cmb2-metabox-description">Show overlay on the before and after image.</p></div></div>';
-
-jQuery('.cmb2-id-bafg-pro-feature1').html(methodhtml);
-jQuery('.cmb2-id-bafg-pro-feature2').html(filterEffect);
-jQuery('.cmb2-id-bafg-pro-feature3').html(filterImage);
-jQuery('.cmb2-id-bafg-pro-feature4').html(otherOptions);
-
-jQuery('.cmb2-id-bafg-pro-feature4 input, .cmb2-id-bafg-pro-feature4 select, .cmb2-id-bafg-pro-feature3 input, .cmb2-id-bafg-pro-feature2 input, .cmb2-id-bafg-pro-feature1 input').attr('disabled', true);
-
-
 /*
+ * Metabox tab script
+ */
+function bafg_option_tab(evt, cityName) {
+    var i, bafg_tabcontent, bafg_tablinks;
+    bafg_tabcontent = document.getElementsByClassName("bafg-tabcontent");
+    for (i = 0; i < bafg_tabcontent.length; i++) {
+        bafg_tabcontent[i].style.display = "none";
+    }
+    bafg_tablinks = document.getElementsByClassName("bafg-tablinks");
+    for (i = 0; i < bafg_tablinks.length; i++) {
+        bafg_tablinks[i].className = bafg_tablinks[i].className.replace(" active", "");
+    }
+    document.getElementById(cityName).style.display = "block";
+    evt.currentTarget.className += " active";
+}
 
+
+jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
+    var bafg_before_after_method = jQuery('input:radio[name=bafg_before_after_method]:checked').val();
+    if (bafg_before_after_method == 'method_2') {
+        jQuery('.bafg-row-before-image, .bafg-row-after-image').hide();
+        jQuery('.bafg-row-before-after-image, .bafg_filter_style, .bafg_filter_apply').show();
+    } else {
+        jQuery('.bafg-row-before-image, .bafg-row-after-image').show();
+        jQuery('.bafg-row-before-after-image, .bafg_filter_style, .bafg_filter_apply').hide();
+    }
+});
+
+jQuery('input:radio[name=bafg_auto_slide]').on('change', function () {
+    var bafg_auto_slide = jQuery('input:radio[name=bafg_auto_slide]:checked').val();
+    if (bafg_auto_slide == 'true') {
+        jQuery('.bafg_move_slider_on_hover').hide();
+        jQuery('.bafg_slide_handle').show();
+    } else {
+        jQuery('.bafg_move_slider_on_hover').show();
+        jQuery('.bafg_slide_handle').hide();
+    }
+});
+
+
+// Uploading files
+var bafg_before_file_frame;
+jQuery('#bafg_before_image_upload').on('click', function (e) {
+    e.preventDefault();
+
+    // If the media frame already exists, reopen it.
+    if (bafg_before_file_frame) {
+        bafg_before_file_frame.open();
+        return;
+    }
+
+    // Create the media frame.
+    bafg_before_file_frame = wp.media.frames.bafg_before_file_frame = wp.media({
+        title: jQuery(this).data('uploader_title'),
+        button: {
+            text: jQuery(this).data('uploader_button_text'),
+        },
+        multiple: false // Set to true to allow multiple files to be selected
+    });
+
+    // When a file is selected, run a callback.
+    bafg_before_file_frame.on('select', function () {
+        // We set multiple to false so only get one image from the uploader
+        attachment = bafg_before_file_frame.state().get('selection').first().toJSON();
+
+        var url = attachment.url;
+
+        //var field = document.getElementById("podcast_file");
+        var field = document.getElementById('bafg_before_image');
+        var thumbnail = document.getElementById('bafg_before_image_thumbnail');
+
+        field.value = url;
+        thumbnail.setAttribute('src',url);
+    });
+
+    // Finally, open the modal
+    bafg_before_file_frame.open();
+});
+
+
+var bafg_after_file_frame;
+jQuery('#bafg_after_image_upload').on('click', function (e) {
+    e.preventDefault();
+
+    // If the media frame already exists, reopen it.
+    if (bafg_after_file_frame) {
+        bafg_after_file_frame.open();
+        return;
+    }
+
+    // Create the media frame.
+    bafg_after_file_frame = wp.media.frames.bafg_after_file_frame = wp.media({
+        title: jQuery(this).data('uploader_title'),
+        button: {
+            text: jQuery(this).data('uploader_button_text'),
+        },
+        multiple: false // Set to true to allow multiple files to be selected
+    });
+
+    // When a file is selected, run a callback.
+    bafg_after_file_frame.on('select', function () {
+        // We set multiple to false so only get one image from the uploader
+        attachment = bafg_after_file_frame.state().get('selection').first().toJSON();
+
+        var url = attachment.url;
     
-    
+        var field = document.getElementById('bafg_after_image');
+        var thumbnail = document.getElementById('bafg_after_image_thumbnail');
+
+        field.value = url;
+        thumbnail.setAttribute('src',url);
+    });
+
+    // Finally, open the modal
+    bafg_after_file_frame.open();
+});
 
 
-*/
+jQuery('.bafg-color-field').each(function () {
+    jQuery(this).wpColorPicker();
+});

@@ -2,10 +2,10 @@
 
     'use strict';
 
-    jQuery(".bafg-twentytwenty-wrapper").each(function () {
+    jQuery(".bafg-twentytwenty-container").each(function () {
 
         jQuery(this).twentytwenty({
-            orientation: jQuery('.bafg-twentytwenty-container',this).attr('bafg-orientation'),
+            orientation: jQuery(this).attr('bafg-orientation'),
         });
     });
     jQuery(window).load(function () {
