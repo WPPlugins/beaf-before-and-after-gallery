@@ -4,7 +4,7 @@ Donate link:
 Tags: before and after gallery,before-after-image before-after, twentytwenty, gallery, jquery twentytwenty, image, slider, before image, after image
 Requires at least: 4.0
 Tested up to: 5.5.3
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
