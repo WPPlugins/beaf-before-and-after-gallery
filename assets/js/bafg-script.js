@@ -42,8 +42,10 @@ function bafg_option_tab(evt, cityName) {
     evt.currentTarget.className += " active";
 }
 
-
-jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
+/*
+Conditional fields
+*/
+function bafg_before_after_method_conditional_field(){
     var bafg_before_after_method = jQuery('input:radio[name=bafg_before_after_method]:checked').val();
     if (bafg_before_after_method == 'method_2') {
         jQuery('.bafg-row-before-image, .bafg-row-after-image').hide();
@@ -52,9 +54,9 @@ jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
         jQuery('.bafg-row-before-image, .bafg-row-after-image').show();
         jQuery('.bafg-row-before-after-image, .bafg_filter_style, .bafg_filter_apply').hide();
     }
-});
+}
 
-jQuery('input:radio[name=bafg_auto_slide]').on('change', function () {
+function bafg_auto_slide_conditional_field(){
     var bafg_auto_slide = jQuery('input:radio[name=bafg_auto_slide]:checked').val();
     if (bafg_auto_slide == 'true') {
         jQuery('.bafg_move_slider_on_hover').hide();
@@ -63,6 +65,19 @@ jQuery('input:radio[name=bafg_auto_slide]').on('change', function () {
         jQuery('.bafg_move_slider_on_hover').show();
         jQuery('.bafg_slide_handle').hide();
     }
+}
+
+jQuery(document).ready(function(){
+    bafg_before_after_method_conditional_field();
+    bafg_auto_slide_conditional_field();
+});
+
+jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
+    bafg_before_after_method_conditional_field();
+});
+
+jQuery('input:radio[name=bafg_auto_slide]').on('change', function () {
+    bafg_auto_slide_conditional_field();
 });
 
 
@@ -143,7 +158,9 @@ jQuery('#bafg_after_image_upload').on('click', function (e) {
     bafg_after_file_frame.open();
 });
 
-
+/*
+Color picker
+*/
 jQuery('.bafg-color-field').each(function () {
     jQuery(this).wpColorPicker();
 });
