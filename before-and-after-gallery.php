@@ -3,7 +3,7 @@
  * Plugin Name: Ultimate Before After Image Gallery – BEAF
  * Plugin URI: https://themefic.com/
  * Description: Want to show comparison of two images? BEAF helps you to easily create before and after image sliders or image gallery.
- * Version: 2.0.3
+ * Version: 2.1.1
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -120,24 +120,61 @@ class BAFG_Before_After_Gallery {
     }
     
     /*
-    * Regiter bafg Shortcode
+    * BAFG shortcode callback
     */
-    function bafg_post_shortcode( $atts, $content = null ){
+    public function bafg_post_shortcode( $atts, $content = null ){
 
         extract( shortcode_atts(array(
             'id' => ''
         ), $atts) );
-
+        
         $b_image = get_post_meta( $id, 'bafg_before_image', true);
         $a_image = get_post_meta( $id, 'bafg_after_image', true);
-
+        
+        $orientation = !empty(get_post_meta( $id, 'bafg_image_styles', true)) ? get_post_meta( $id, 'bafg_image_styles', true) : 'horizontal';
+        $offset = !empty(get_post_meta( $id, 'bafg_default_offset', true)) ? get_post_meta( $id, 'bafg_default_offset', true) : '0.5';
+        $before_label = !empty(get_post_meta( $id, 'bafg_before_label', true)) ? get_post_meta( $id, 'bafg_before_label', true) : 'Before';
+        $after_label = !empty(get_post_meta( $id, 'bafg_after_label', true)) ? get_post_meta( $id, 'bafg_after_label', true) : 'After';
+        $overlay = !empty(get_post_meta( $id, 'bafg_no_overlay', true)) ? get_post_meta( $id, 'bafg_no_overlay', true) : 'no';
+        $move_slider_on_hover = !empty(get_post_meta( $id, 'bafg_move_slider_on_hover', true)) ? get_post_meta( $id, 'bafg_move_slider_on_hover', true) : 'no';
+        $click_to_move = !empty(get_post_meta( $id, 'bafg_click_to_move', true)) ? get_post_meta( $id, 'bafg_click_to_move', true) : 'no';
+        
         ob_start();
         if(get_post_status($id) == 'publish' ) :
         ?>
-        <div class="bafg-twentytwenty-container default" bafg-orientation="<?php echo esc_attr(get_post_meta( $id, 'bafg_image_styles', true)); ?>">
-            <img src="<?php echo esc_url($b_image); ?>" alt="Image">
-            <img src="<?php echo esc_url($a_image); ?>" alt="Image">
+        <div class="bafg-twentytwenty-container <?php echo esc_attr('slider-'.$id.''); ?> <?php if(get_post_meta($id, 'bafg_custom_color', true) == 'yes') echo 'bafg-custom-color'; ?>" bafg-orientation="<?php echo esc_attr($orientation); ?>" bafg-default-offset="<?php echo esc_attr($offset); ?>" bafg-before-label="<?php echo esc_attr($before_label); ?>" bafg-after-label="<?php echo esc_attr($after_label); ?>" bafg-overlay="<?php echo esc_attr($overlay); ?>" bafg-move-slider-on-hover="<?php echo esc_attr($move_slider_on_hover); ?>" bafg-click-to-move="<?php echo esc_attr($click_to_move); ?>">
+            <img src="<?php echo esc_url($b_image); ?>" alt="Before Image">
+            <img src="<?php echo esc_url($a_image); ?>" alt="After Image">
         </div>
+        <style>
+        <?php
+        $bafg_before_label_background = !empty(get_post_meta( $id, 'bafg_before_label_background', true )) ? get_post_meta( $id, 'bafg_before_label_background', true ) : '';
+        
+        $bafg_before_label_color = !empty(get_post_meta( $id, 'bafg_before_label_color', true )) ? get_post_meta( $id, 'bafg_before_label_color', true ) : '';
+        
+        $bafg_after_label_background = !empty(get_post_meta( $id, 'bafg_after_label_background', true )) ? get_post_meta( $id, 'bafg_after_label_background', true ) : '';
+        
+        $bafg_after_label_color = !empty(get_post_meta( $id, 'bafg_after_label_color', true )) ? get_post_meta( $id, 'bafg_after_label_color', true ) : '';
+        ?>
+        <?php
+        if( !empty($bafg_before_label_background) || !empty($bafg_before_label_color) ) {
+        ?>
+        .<?php echo 'slider-'.$id.''; ?> .twentytwenty-before-label::before {
+            background: <?php echo esc_attr($bafg_before_label_background); ?>;
+            color: <?php echo esc_attr($bafg_before_label_color); ?>;
+        }
+        <?php } ?>
+            
+        <?php
+        if( !empty($bafg_after_label_background) || !empty($bafg_after_label_color) ) {
+        ?>
+        .<?php echo 'slider-'.$id.''; ?> .twentytwenty-after-label::before {
+            background: <?php echo esc_attr($bafg_after_label_background); ?>;
+            color: <?php echo esc_attr($bafg_after_label_color); ?>;
+        }
+        <?php } ?>
+            
+        </style>
         <?php
         endif;
         return ob_get_clean();

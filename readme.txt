@@ -1,10 +1,10 @@
 === Ultimate Before After Image Gallery - BEAF ===
 Contributors: psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
 Donate link: 
-Tags: before and after gallery,before-after-image, before-after, twentytwenty, gallery, jquery twentytwenty, image, slider, image comparison, before image, after image
+Tags: before-after, before-after-gallery, before-after-slider, before-after-image, twentytwenty,  jquery-twentytwenty, image, slider, image-comparison, before-image, after-image  
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 2.0.3
+Stable tag: 2.1.1
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -13,58 +13,61 @@ Want to show comparison of two images? BEAF helps you to easily create before an
 
 == Description ==
 
-BEAF is the Ultimate Before After Image comparison Slider / Gallery plugin. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery.
+BEAF is the Ultimate Before After Image comparison Slider / Gallery plugin. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery. BEAF let’s you add unlimited numbers of slider. You heard it right, unlimited for **FREE**. BEAF also comes up with premium high-quality features that will help you showcase your portfolio in a better way than others.
 
 <strong>Demo Link </strong>
-> <strong><a href="https://live.themefic.com/beaf/" target="_blank">Try out the demo</a></strong> to see it in action!
+> <strong><a href="https://live.themefic.com/beaf/" target="_blank">Check out the demo</a></strong> to see it in action!
 
+You can showcase your before and after work by comparing two before and after images. This plugin is specially perfect for Real Estate, Dental, Medical and any industry to showcase their customer/patient’s before-after status. 
 
-You can showcase your before and after work by comparing two before and after images. This plugin is specially perfect for Real Estate, Dental and Medical industry to showcase their customer/patient’s before-after status. 
+> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including 4 Awesome looking Preview Styles.
 
-This **FREE** version let’s you add unlimited numbers of slider. You heard it right, unlimited for **FREE**. 
-
-You can also check the **Pro version** for more features.
-
-
-
-> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Upgrade to pro</a></strong>
-
-
-<strong>Demo Link </strong>
-> <strong><a href="https://live.themefic.com/beaf/" target="_blank">Try out the demo</a></strong> to see it in action!
+> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Check BEAF Pro</a></strong>
 
 ### How It works:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/EijjXTimgDo" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/gApTEljpZy4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+Want to know all the latest news and be part of the BEAF community? Join our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook Themefic Community group!</a>
 
 <hr>
 
-<strong>Features : </strong>
+### Features:
+
+Here are the most important features of BEAF. If you need any further information, please feel free to contact us. Below are the best offerings of BEAF:
+
+* **Multiple layout:** Display images in Horizontal or Vertical layout.
+
+* **Option Panel:** BEAF has built in easy-to-use option panel. You can add or remove any options from this panel.
+
+* **Label Change:** Change the Label of Before-After to something you want.
+
+* **Label Color Change:** You can easily change the color and background of Label.
+
+* **Disable Overlay:** You can disable the overlay from the options Panel.
+
+* **Unlimited Slider:** You can create unlimited number of slider
+
+* **Mouse Hover:** You can move slider on Mouse hover.
+
+* **Shortcode Generator:** After your publish, a shortcode will generate so that you can publish the slider anywhere on your website.
+
+* **Support popular page builders:** BEAF is fully compatible with popular page builders like Elementor, WP Bakery, DIVI, Beaver etc. See the list below (Coming up on next Update)
 
 * **Responsive and Touch Compatibility** : BEAF is fully responsive and also supports touch on mobile devices.
 
 * **Awesome UI:** Easy and clean user interface
-Lightweight: The plugin is so lightweight that it won’t impact much on your speed.
 
-* **Speed optimized:** Compatible with any lazy load plugins.
+* **Lightweight:** The plugin is so lightweight that it won’t impact much on your speed.
+
+* **Speed optimized:** Compatible with any lazy load plugins. It also works with WEBP images.
 
 * **SEO Friendly:** Support WP Image alt as image alt and title.
-
-* **Unlimited Slider:** You can create unlimited number of slider
-
-* **Shortcode Generator:** After your publish, a shortcode will generate so that you can publish the slider anywhere on your website
-
-* **Multiple layout:** Display images in Horizontal or Vertical layout
 
 * **Live Preview:** See the preview of the slider/gallery while editing (Coming soon)
 
 * **Widget Support:** Add before-after on widgets. (Coming soon)
 
-* **Support popular page builders:** See the list below (Coming soon)
-
-* **Flexible Image** — You can use any image size.. (Coming Soon)
-
-
-> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Upgrade to pro</a></strong>
+* **Flexible Image** — You can use any image size. (Coming Soon)
 
 <hr>
 
@@ -72,41 +75,38 @@ Lightweight: The plugin is so lightweight that it won’t impact much on your sp
 
 
 * WP Bakery Visual Composer. (Coming Soon)
-
 * Elementor Page Builder. (Coming Soon)
 * Divi Page Builder (Coming Soon)
 * Beaver Builder (Coming Soon)
 
 <hr>
-<strong>Pro Features</strong>
+
+### Pro Features
 
 There is also a pro version of this plugin. You will get more features and advantages on the pro version. Here are few feature of the Pro Version:
 
 * All Free Features
-* Multiple Styles to Choose
-* Make slider using a single image
-* Auto slide
-* Disable slider handle
-* Override Default CSS and add * * your own style
-* Move with Mouse Click on Image
-* Move with Mouse Hover
-* Customizable Default Slider * * Offset
-* CSS Image Filter Effect for both Normal and Hover State
-* Customized Before/After Texts
-* Customizable Background for * * Before/After Texts
-* Customizable Text Color for Before/After Texts
-* Option to Show/Hide Background * Overlay on Mouse Hover
+* **Additional layout:** The Pro version includes 5 Additional Awesome looking Preview Styles.
+
+* **Single Image Slider:** You can make slider using a single image.
+
+* **Single Image Slider Effects:** The Single image has filter effects like Grayscale, Blur, Saturate, Sepia etc. The filter can be added on Before or After image.
+
+* **Auto Slide:** The Slider will slide automatically.
+
+* **Disable slider handle:** You can easily disable slider handle.
+
 * Customizable handle color and width (Coming soon)
 * Define Any Initial Position for Your Slider (Coming soon)
 * Customizable Background 
-*  Overlay Color (Normal Color and Linear/Radial Gradient) (Coming soon)
+* Overlay Color (Normal Color and Linear/Radial Gradient) (Coming soon)
 * Compare more than two images (Coming soon)
+
+> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">View Pro Version</a></strong>
 
 <strong>Premium Support</strong>
 
-We provides very limited support on the WordPress.org forums. Please feel free to post questions or bug reports, but for timely support, we recommend purchasing Pro version.
-
-> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">View Pro Version</a></strong>
+We provides very limited support on the WordPress.org forums. Please feel free to post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group!</a>, but for urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
 
 <strong>Privacy Policy : </strong>
 
@@ -118,6 +118,7 @@ BEAF is based on the famous <a href="https://zurb.com/playground/twentytwenty">T
 
 <strong>Our Other Plugins</strong>
 
+* <a href="https://themefic.com/plugins/wooinstant/" target="_blank">Onepage / Quick / Direct Checkout for WooCommerce.</a>
 * <a href="https://wordpress.org/plugins/woosync-product-stock-synchronizer-for-woocommerce/">Syncfic - Product Stock Synchronizer for WooCommerce</a>
 * <a href="https://wordpress.org/plugins/wp-guidance-tutorial-for-beginners/">WP Guidance - Guideline/Tutorial for WordPress Beginners</a>
 * <a href="https://wordpress.org/plugins/bangladesh-district-upazilla-dropdown-list-for-contact-form-7/">Bangladesh (District & Upazilla) Dropdown list for Contact form 7</a>
@@ -166,13 +167,14 @@ Yes, we fully support both the free and pro version. Please feel free to post qu
 
 == Screenshots ==
 
-1. Vertical Demo
-2. Horizontal demo
-3. Admin Preview
-4. Admin Preview
-
-
-
+1. Vertical & Horizontal Demo
+2. Change Before-After Label
+3. Disable Overlay
+4. Move Slider on Mouse Hover
+5. Change Before-After Label Background and Color
+6. Option Panel 1
+7. Option Panel 2
+8. Option Panel 3
 
 
 
