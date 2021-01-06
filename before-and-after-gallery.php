@@ -1,9 +1,9 @@
 <?php
 /**
- * Plugin Name: Ultimate Before After Image Gallery – BEAF
- * Plugin URI: https://themefic.com/
- * Description: Want to show comparison of two images? BEAF helps you to easily create before and after image sliders or image gallery.
- * Version: 2.1.1
+ * Plugin Name: Ultimate Before After Image Slider - BEAF
+ * Plugin URI: https://themefic.com/plugins/beaf/
+ * Description: Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery.
+ * Version: 2.1.2
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+

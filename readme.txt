@@ -1,33 +1,35 @@
-=== Ultimate Before After Image Gallery - BEAF ===
-Contributors: psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
+=== Ultimate Before After Image Slider - BEAF ===
+Contributors: themefic, psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
 Donate link: 
-Tags: before-after, before-after-gallery, before-after-slider, before-after-image, twentytwenty,  jquery-twentytwenty, image, slider, image-comparison, before-image, after-image  
+Tags: before-after, before-after-slider-wordpress, wordpress-before-and-after-slider, before-after-wordpress-plugin, before-after-gallery, before-after-slider, before-after-image, twentytwenty,  jquery-twentytwenty, wordpress-before-after-slider, before-after-wordpress, before-after-elementor, elementor-before-and-after-slider, before-and-after-wordpress-plugin
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 2.1.1
+Stable tag: 2.1.2
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Want to show comparison of two images? BEAF helps you to easily create before and after image sliders or image gallery.
+Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery.
 
 == Description ==
 
-BEAF is the Ultimate Before After Image comparison Slider / Gallery plugin. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery. BEAF let’s you add unlimited numbers of slider. You heard it right, unlimited for **FREE**. BEAF also comes up with premium high-quality features that will help you showcase your portfolio in a better way than others.
+Looking for a WordPress Before and After Slider Plugin? Want to show comparison of two images?  BEAF is the Ultimate Before After WordPress Plugin with which you can easily create beautiful Before After Image comparison Slider or Gallery. 
+
+BEAF let’s you add unlimited numbers of Before After Slider in WordPress. You heard it right, unlimited for FREE. BEAF also comes up with premium high-quality features that will help you showcase your portfolio in a better way than others.
 
 <strong>Demo Link </strong>
 > <strong><a href="https://live.themefic.com/beaf/" target="_blank">Check out the demo</a></strong> to see it in action!
 
-You can showcase your before and after work by comparing two before and after images. This plugin is specially perfect for Real Estate, Dental, Medical and any industry to showcase their customer/patient’s before-after status. 
+With this Before and After WordPress plugin, You can showcase your before and after work by comparing two before and after images. 
 
-> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including 4 Awesome looking Preview Styles.
+> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including 4 Awesome looking Preview Styles. In addition, you can create Before After Slider with One Image.
 
 > <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Check BEAF Pro</a></strong>
 
 ### How It works:
 <iframe width="560" height="315" src="https://www.youtube.com/embed/gApTEljpZy4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
-Want to know all the latest news and be part of the BEAF community? Join our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook Themefic Community group!</a>
+Want to know all the latest news and be a part of the BEAF community? Join our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook Community group!</a>
 
 <hr>
 
@@ -146,7 +148,15 @@ Image Before & After means comparing multiple images before and after situation.
 
 = What is BEAF? =
 
-BEAF is a WordPress plugin to show Image Before & After Element. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery.
+BEAF is a WordPress plugin to create WordPress Before After Slider. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery.
+
+= How to create a before and after slider in WordPress? =
+
+If you want to create a slider to show before and after in WordPress, please check this <a href="https://youtu.be/D2LY2uN0lDs" target="_blank">video</a></strong>. In this video, you will have idea how to add a before & after images comparison slider in your WordPress Website.
+
+= Can we use BEAF for Elementor? =
+
+Yes, you can. For now, you can create elementor before and after slider using our Shortcode. Soon we will release a fully supported version in which you can create before after image comparison slider for elementor within their editor.
 
 = How to install BEAF? =
 
