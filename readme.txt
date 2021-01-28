@@ -1,15 +1,15 @@
 === Ultimate Before After Image Slider - BEAF ===
-Contributors: themefic, psdtowpservice, raihan143, rakib8373, kamrul0424, mdshuvo
+Contributors: themefic, psdtowpservice, raihan143, kamrul0424
 Donate link: 
-Tags: before-after, before-after-slider-wordpress, wordpress-before-and-after-slider, before-after-wordpress-plugin, before-after-gallery, before-after-slider, before-after-image, twentytwenty,  jquery-twentytwenty, wordpress-before-after-slider, before-after-wordpress, before-after-elementor, elementor-before-and-after-slider, before-and-after-wordpress-plugin
+Tags: before-after, before-after-wordpress, before-after-elementor, before-after-slider-wordpress, wordpress-before-and-after-slider, before-after-wordpress-plugin, before-after-gallery, before-after-slider, before-after-image, twentytwenty, jquery-twentytwenty, wordpress-before-after-slider, elementor-before-and-after-slider, before-and-after-wordpress-plugin
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 2.1.2
+Stable tag: 2.2.3
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery.
+Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery. Elementor Supported.
 
 == Description ==
 
@@ -27,7 +27,7 @@ With this Before and After WordPress plugin, You can showcase your before and af
 > <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Check BEAF Pro</a></strong>
 
 ### How It works:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gApTEljpZy4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ElgxbyPYH6Y" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Want to know all the latest news and be a part of the BEAF community? Join our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook Community group!</a>
 
@@ -53,7 +53,7 @@ Here are the most important features of BEAF. If you need any further informatio
 
 * **Shortcode Generator:** After your publish, a shortcode will generate so that you can publish the slider anywhere on your website.
 
-* **Support popular page builders:** BEAF is fully compatible with popular page builders like Elementor, WP Bakery, DIVI, Beaver etc. See the list below (Coming up on next Update)
+* **Support popular page builders:** BEAF is fully compatible with popular page builders like Elementor, WP Bakery, DIVI, Beaver etc. See the list below.
 
 * **Responsive and Touch Compatibility** : BEAF is fully responsive and also supports touch on mobile devices.
 
@@ -75,9 +75,8 @@ Here are the most important features of BEAF. If you need any further informatio
 
 <strong>Supported Page Builders : </strong>
 
-
+* **Elementor Page Builder:** With our Elementor Addon, you can easily create before after elementor slider.
 * WP Bakery Visual Composer. (Coming Soon)
-* Elementor Page Builder. (Coming Soon)
 * Divi Page Builder (Coming Soon)
 * Beaver Builder (Coming Soon)
 
@@ -156,7 +155,7 @@ If you want to create a slider to show before and after in WordPress, please che
 
 = Can we use BEAF for Elementor? =
 
-Yes, you can. For now, you can create elementor before and after slider using our Shortcode. Soon we will release a fully supported version in which you can create before after image comparison slider for elementor within their editor.
+Yes, you can. Open your elementor editor, search BEAF, you will find our addon. Just add it, select the gallery, that's it. You can also create elementor before and after slider using our Shortcode.
 
 = How to install BEAF? =
 
@@ -185,6 +184,7 @@ Yes, we fully support both the free and pro version. Please feel free to post qu
 6. Option Panel 1
 7. Option Panel 2
 8. Option Panel 3
+9. Elementor Addon
 
 
 
