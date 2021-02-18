@@ -3,7 +3,7 @@
  * Plugin Name: Ultimate Before After Image Slider - BEAF
  * Plugin URI: https://themefic.com/plugins/beaf/
  * Description: Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery. Elementor Supported.
- * Version: 2.2.3
+ * Version: 2.2.4
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -83,17 +83,17 @@ class BAFG_Before_After_Gallery {
         register_post_type( 'bafg',
             array(
                 'labels' => array(
-                    'name' => _x( 'Before and After Gallery', 'bafg' ),
-                    'singular_name' => _x( 'Before and After Gallery', 'bafg' ),
+                    'name' => _x( 'Before and After Slider', 'bafg' ),
+                    'singular_name' => _x( 'Before and After Slider', 'bafg' ),
                     'add_new' => __( 'Add New', 'bafg' ),
-                    'add_new_item' => __( 'Add New Gallery', 'bafg' ),
-                    'new_item' => __( 'New Gallery', 'bafg' ),
-                    'edit_item' => __( 'Edit Gallery', 'bafg' ),
-                    'view_item' => __( 'View Gallery', 'bafg' ),
-                    'all_items' => __( 'All Galleries', 'bafg' ),
-                    'search_items' => __( 'Search Galleries', 'bafg' ),
-                    'not_found' => __( 'No gallery found.', 'bafg' ),
-                    'not_found_in_trash' => __( 'No gallery found in Trash.', 'bafg' ),
+                    'add_new_item' => __( 'Add New Slider', 'bafg' ),
+                    'new_item' => __( 'New Slider', 'bafg' ),
+                    'edit_item' => __( 'Edit Slider', 'bafg' ),
+                    'view_item' => __( 'View Slider', 'bafg' ),
+                    'all_items' => __( 'All Sliders', 'bafg' ),
+                    'search_items' => __( 'Search Sliders', 'bafg' ),
+                    'not_found' => __( 'No slider found.', 'bafg' ),
+                    'not_found_in_trash' => __( 'No slider found in Trash.', 'bafg' ),
                 ),
                 'has_archive' => true,
                 'public' => true,

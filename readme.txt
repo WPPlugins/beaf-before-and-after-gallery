@@ -4,7 +4,7 @@ Donate link:
 Tags: before-after, before-after-wordpress, before-after-elementor, before-after-slider-wordpress, wordpress-before-and-after-slider, before-after-wordpress-plugin, before-after-gallery, before-after-slider, before-after-image, twentytwenty, jquery-twentytwenty, wordpress-before-after-slider, elementor-before-and-after-slider, before-and-after-wordpress-plugin
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 2.2.3
+Stable tag: 2.2.4
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -37,19 +37,19 @@ Want to know all the latest news and be a part of the BEAF community? Join our <
 
 Here are the most important features of BEAF. If you need any further information, please feel free to contact us. Below are the best offerings of BEAF:
 
-* **Multiple layout:** Display images in Horizontal or Vertical layout.
+* **<a href="https://live.themefic.com/beaf/#multiple-layout">Multiple layout</a>:** Display images in Horizontal or Vertical layout.
 
 * **Option Panel:** BEAF has built in easy-to-use option panel. You can add or remove any options from this panel.
 
-* **Label Change:** Change the Label of Before-After to something you want.
+* **<a href="https://live.themefic.com/beaf/#label-change">Label Change</a>:** Change the Label of Before-After to something you want.
 
-* **Label Color Change:** You can easily change the color and background of Label.
+* **<a href="https://live.themefic.com/beaf/#color-change">Label Color Change</a>:** You can easily change the color and background of Label.
 
-* **Disable Overlay:** You can disable the overlay from the options Panel.
+* **<a href="https://live.themefic.com/beaf/#no-overlay">Disable Overlay</a>:** You can disable the overlay from the options Panel.
 
 * **Unlimited Slider:** You can create unlimited number of slider
 
-* **Mouse Hover:** You can move slider on Mouse hover.
+* **<a href="https://live.themefic.com/beaf/#mouse-hover">Mouse Hover</a>:** You can move slider on Mouse hover.
 
 * **Shortcode Generator:** After your publish, a shortcode will generate so that you can publish the slider anywhere on your website.
 
@@ -87,13 +87,13 @@ Here are the most important features of BEAF. If you need any further informatio
 There is also a pro version of this plugin. You will get more features and advantages on the pro version. Here are few feature of the Pro Version:
 
 * All Free Features
-* **Additional layout:** The Pro version includes 5 Additional Awesome looking Preview Styles.
+* **<a href="https://live.themefic.com/beaf/pro/#new-style">Additional layout</a>:** The Pro version includes 5 Additional Awesome looking Preview Styles.
 
-* **Single Image Slider:** You can make slider using a single image.
+* **<a href="https://live.themefic.com/beaf/pro/#single-image">Single Image Slider</a>:** You can make slider using a single image.
 
-* **Single Image Slider Effects:** The Single image has filter effects like Grayscale, Blur, Saturate, Sepia etc. The filter can be added on Before or After image.
+* **Single Image Slider Effects:** The Single image has filter effects like <a href="https://live.themefic.com/beaf/pro/#grayscale">Grayscale</a>, <a href="https://live.themefic.com/beaf/pro/#blur">Blur</a>, <a href="https://live.themefic.com/beaf/pro/#saturate">Saturate</a>, <a href="https://live.themefic.com/beaf/pro/#sepia">Sepia</a> etc. The filter can be added on Before or After image.
 
-* **Auto Slide:** The Slider will slide automatically.
+* **<a href="https://live.themefic.com/beaf/pro/#auto-slide">Auto Slide</a>:** The Slider will slide automatically.
 
 * **Disable slider handle:** You can easily disable slider handle.
 
@@ -119,7 +119,7 @@ BEAF is based on the famous <a href="https://zurb.com/playground/twentytwenty">T
 
 <strong>Our Other Plugins</strong>
 
-* <a href="https://themefic.com/plugins/wooinstant/" target="_blank">Onepage / Quick / Direct Checkout for WooCommerce.</a>
+* <a href="https://wordpress.org/plugins/instantio" target="_blank">Onepage / Direct Checkout for WooCommerce - Instantio</a>
 * <a href="https://wordpress.org/plugins/woosync-product-stock-synchronizer-for-woocommerce/">Syncfic - Product Stock Synchronizer for WooCommerce</a>
 * <a href="https://wordpress.org/plugins/wp-guidance-tutorial-for-beginners/">WP Guidance - Guideline/Tutorial for WordPress Beginners</a>
 * <a href="https://wordpress.org/plugins/bangladesh-district-upazilla-dropdown-list-for-contact-form-7/">Bangladesh (District & Upazilla) Dropdown list for Contact form 7</a>
