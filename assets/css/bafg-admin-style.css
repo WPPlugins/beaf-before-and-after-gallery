@@ -237,6 +237,7 @@ ul.orientation-style li {
 }
 
 #bafg_gallery_generator input[type=text],
+#bafg_gallery_generator input[type=number],
 #bafg_gallery_generator select {
 	width: 100%;
 	padding: 12px 20px;

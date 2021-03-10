@@ -3,7 +3,7 @@
  * Plugin Name: Ultimate Before After Image Slider & Gallery - BEAF
  * Plugin URI: https://themefic.com/plugins/beaf/
  * Description: Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery. Elementor Supported.
- * Version: 3.0.1
+ * Version: 3.0.2
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -248,7 +248,8 @@ class BAFG_Before_After_Gallery {
 		
         extract( shortcode_atts(array(
             'category' => '',
-            'column' => ''
+            'column' => '',
+            'items' => -1
         ), $atts) );
 		
 		
@@ -256,7 +257,7 @@ class BAFG_Before_After_Gallery {
 			
 			$gallery_query = new WP_Query( array(
 				'post_type' => 'bafg',
-				'posts_per_page' => -1,
+				'posts_per_page' => $items,
 				'tax_query' => array(
 					array (
 						'taxonomy' => 'bafg_gallery',

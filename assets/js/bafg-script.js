@@ -171,16 +171,31 @@ jQuery('.bafg-color-field').each(function () {
 jQuery('#bafg_gallery_generator #bafg_gallery_shortcode_generator').on( 'click', function(){
 	var cata_field = jQuery('#bafg_gallery_generator #bafg_gallery_cata');
 	var cata_id = cata_field.val();
-	
-	if( cata_id == '' ){
+	var items_field = jQuery('#bafg_gallery_generator #bafg_gallery_item');
+	var items = items_field.val();
+    
+    if( cata_id == '' ){
 		cata_field.css('border-color','red');
 		return;
 	}else {
 		cata_field.css('border-color','#ccc');
 	}
+    
+    if( items != '' && isNaN(items) ){
+		items_field.css('border-color','red');
+		return;
+	}else {
+		items_field.css('border-color','#ccc');
+	}
 	
 	var column = jQuery('#bafg_gallery_generator #bafg_gallery_column').val();
-	var bafg_shortcode = '[bafg_gallery category='+cata_id+' column='+column+']'
+    
+    var max_items = '';
+    if( items != '' ){
+        var max_items = ' items='+items+'';
+    }
+    
+	var bafg_shortcode = '[bafg_gallery category='+cata_id+' column='+column+''+max_items+']';
 	jQuery('#bafg_gallery_generator #bafg_gallery_shortcode').val(bafg_shortcode).focus();
 	
 } );
