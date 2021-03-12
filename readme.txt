@@ -1,10 +1,10 @@
 === Ultimate Before After Image Slider & Gallery - BEAF ===
 Contributors: themefic, psdtowpservice, raihan143, kamrul0424
 Donate link: 
-Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin
+Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
 Requires at least: 4.0
 Tested up to: 5.6
-Stable tag: 3.0.2
+Stable tag: 3.0.3
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -193,6 +193,10 @@ Yes, we fully support both the free and pro version. Please feel free to post qu
 
 
 == Changelog ==
+
+= 3.0.3 - 10/03/2021 =
+
+- Fixed: Known issues
 
 = 3.0.2 - 28/02/2021 =
 
