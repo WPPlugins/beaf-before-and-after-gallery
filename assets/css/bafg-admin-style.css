@@ -222,23 +222,54 @@ ul.orientation-style li {
 }
 
 /* Gallery shortcode generator CSS */
-#bafg_gallery_generator {
+@media (min-width: 783px) {
+	.bafg-wrap {
+		display: flex;
+	}
+	
+	#bafg_gallery_generator,
+	#bafg_filter_gallery_style,
+	#bafg_filter_gallery_generator {
+		height: 100%
+	}
+}
+
+#bafg_gallery_generator,
+#bafg_filter_gallery_style,
+#bafg_filter_gallery_generator {
 	margin-top: 50px;
 	border-radius: 5px;
 	background-color: #fff;
 	padding: 20px;
 	max-width: 350px;
-	position: relative
+	position: relative;
+	display: inline-block;
 }
-#bafg_gallery_generator h2 {
+
+#bafg_filter_gallery_style {
+	width: 350px;
+}
+
+#bafg_gallery_generator,
+#bafg_filter_gallery_generator {
+	margin-right: 30px
+}
+
+#bafg_gallery_generator h2,
+#bafg_filter_gallery_style h2,
+#bafg_filter_gallery_generator h2 {
 	color: #23282d;
 	font-size: 1.3em;
 	margin: 1em 0;
 }
 
 #bafg_gallery_generator input[type=text],
+#bafg_filter_gallery_generator input[type=text],
 #bafg_gallery_generator input[type=number],
-#bafg_gallery_generator select {
+#bafg_filter_gallery_generator input[type=number],
+#bafg_gallery_generator select,
+#bafg_filter_gallery_generator select,
+#bafg_filter_gallery_style input[type=number] {
 	width: 100%;
 	padding: 12px 20px;
 	margin: 8px 0;
@@ -248,7 +279,9 @@ ul.orientation-style li {
 	box-sizing: border-box;
 }
 
-#bafg_gallery_generator input[type=submit] {
+#bafg_gallery_generator input[type=submit],
+#bafg_filter_gallery_style input[type=submit],
+#bafg_filter_gallery_generator input[type=submit] {
 	width: 100%;
 	background-color: #0652DD;
 	color: white;
@@ -259,10 +292,14 @@ ul.orientation-style li {
 	cursor: pointer;
 }
 
-#bafg_gallery_generator input[type=submit]:hover {
+#bafg_gallery_generator input[type=submit]:hover,
+#bafg_filter_gallery_generator input[type=submit]:hover,
+#bafg_filter_gallery_style input[type=submit]:hover {
 	background-color: #0f60f4;
 }
-#bafg_gallery_shortcode_copy_alert {
+
+#bafg_gallery_shortcode_copy_alert,
+#bafg_filter_gallery_shortcode_copy_alert {
 	position: absolute;
 	width: 100%;
 	height: 100%;
@@ -278,4 +315,21 @@ ul.orientation-style li {
 	font-size: 21px;
 	font-weight: 600;
 	display: none
+}
+
+.bafg-upgrade-to-pro {
+	position: absolute;
+	top: 0;
+	text-align: center;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	background-color: rgba(255, 255, 255, 0.57)
+}
+
+.bafg-upgrade-to-pro a {
+	color: #e61c1c;
+	text-decoration: none
 }

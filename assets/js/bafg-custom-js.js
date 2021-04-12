@@ -38,12 +38,14 @@
         jQuery(".twentytwenty-wrapper .design-1 .twentytwenty-handle").wrapInner("<div class='handle-trnasf' />");
         
     jQuery(window).on('load', function () {
-        jQuery(document).resize();
         
         jQuery(".bafg-twentytwenty-container").each(function () {
             var beforeImageW = jQuery(this).find('img.twentytwenty-before').width();
             jQuery(this).css( 'max-width', beforeImageW + 'px' );
         });
+        
+        jQuery(window).trigger("resize.twentytwenty");
+        
     });
         
 })(jQuery);

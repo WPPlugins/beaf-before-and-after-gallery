@@ -4,7 +4,7 @@ Donate link:
 Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
 Requires at least: 4.0
 Tested up to: 5.7
-Stable tag: 3.0.6
+Stable tag: 3.1.0
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -22,7 +22,7 @@ BEAF let’s you add unlimited numbers of Before After Slider & Gallery in WordP
 
 With this Before and After WordPress plugin, You can showcase your before and after work by comparing two before and after images. 
 
-> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including 4 Awesome looking Preview Styles. In addition, you can create Before After Slider with One Image.
+> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including **4 Awesome looking Preview Styles, Before-After with Single Image, Multi-Columns Filterable Gallery, Auto Slide** and many more.
 
 > <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Check BEAF Pro</a></strong>
 
@@ -80,9 +80,10 @@ Here are the most important features of BEAF. If you need any further informatio
 <strong>Supported Page Builders : </strong>
 
 * **Elementor Page Builder:** With our Elementor Addon, you can easily create before after elementor slider.
-* WP Bakery Visual Composer. (Coming Soon)
-* Divi Page Builder (Coming Soon)
-* Beaver Builder (Coming Soon)
+* **WP Bakery / Visual Composer:** As we are shortcode based, you can easily create before after slider/gallery through WP Bakery / Visual Composer.
+* **Divi Page Builder:** As we are shortcode based, you can easily create before after slider/gallery through Divi Page Builder.
+* **Beaver Builder:** As we are shortcode based, you can easily create before after slider/gallery through Beaver Builder.
+* **Gutenberg / WP Default Block Editor:** As we are shortcode based, you can easily create before after slider/gallery through Gutenberg / WP Default Block Editor.
 
 <hr>
 
@@ -92,6 +93,8 @@ There is also a pro version of this plugin. You will get more features and advan
 
 * All Free Features
 * **<a href="https://live.themefic.com/beaf/pro/#new-style">Additional layout</a>:** The Pro version includes 5 Additional Awesome looking Preview Styles.
+
+* **<a href="https://live.themefic.com/beaf/pro/#filtergallery">Filterable Before - After Gallery</a>:** Create 2 Columns, 3 Columns and 4 Columns Filterable Before After Gallery in WordPress with BEAF Pro. You can add as many 2-3-4 columns galleries as you want. The galleries can be combination of all the above mentioned Preview Styles & Single Image Styles. The color and padding of the filters can be edited from the options panel.
 
 * **<a href="https://live.themefic.com/beaf/pro/#single-image">Single Image Slider</a>:** You can make slider using a single image.
 
@@ -111,7 +114,7 @@ There is also a pro version of this plugin. You will get more features and advan
 
 <strong>Premium Support</strong>
 
-We provides very limited support on the WordPress.org forums. Please feel free to post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group!</a>, but for urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
+We provide full support on the WordPress.org forums. You can also post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group</a> or <a href="https://themefic.com/contact/">our website</a>. However, please note that, for free version's support/replies, there can be delays upto 24-48 hours. So, if you need urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
 
 <strong>Privacy Policy : </strong>
 
@@ -152,7 +155,7 @@ BEAF is a WordPress plugin to create WordPress Before After Slider. Want to show
 
 = How to create a before and after slider in WordPress? =
 
-If you want to create a slider to show before and after in WordPress, please check this <a href="https://youtu.be/D2LY2uN0lDs" target="_blank">video</a></strong>. In this video, you will have idea how to add a before & after images comparison slider in your WordPress Website.
+If you want to create a slider to show before and after in WordPress, please check this <a href="https://youtu.be/MLkJ1jL-TZM" target="_blank">video</a></strong>. In this video, you will have idea how to add a before & after images comparison slider in your WordPress Website.
 
 = Can we use BEAF for Elementor? =
 
@@ -168,11 +171,15 @@ Yes, BEAF is fully free which is available on WordPress.org. This free version w
 
 = Can I create before after gallery with BEAF? =
 
-Yes, with BEAF you can create multi-column before after gallery.
+Yes, with BEAF you can create multi-columns before after gallery.
+
+= How to create a filterable before after gallery in WordPress? =
+
+With <a href="https://live.themefic.com/beaf/pro/#filtergallery">BEAF Pro</a>: , you can easily do it. Create 2 Columns, 3 Columns and 4 Columns Filterable Before After Gallery in WordPress with BEAF Pro. You can add as many 2-3-4 columns galleries as you want. The galleries can be combination of all the above mentioned Preview Styles & Single Image Styles. The color and padding of the filters can be edited from the options panel.
 
 = Is free version supported? =
 
-Yes, we fully support both the free and pro version. Please feel free to post questions or bug reports through our website, but for timely support, we recommend purchasing Pro version.
+Yes, We provide full support on the WordPress.org forums. You can also post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group!</a> or <a href="https://themefic.com/contact/">our website</a>. However, please note that, for free version's support/replies, there can be delays upto 24-48 hours. So, if you need urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
 
 =  =
 
@@ -193,6 +200,10 @@ Yes, we fully support both the free and pro version. Please feel free to post qu
 
 
 == Changelog ==
+
+= 3.1.0 - 1/04/2021 =
+
+- Fixed: Compatiblity issues with BEAF Pro
 
 = 3.0.6 - 27/03/2021 =
 

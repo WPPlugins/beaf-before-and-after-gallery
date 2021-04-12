@@ -45,10 +45,7 @@ function bafg_metabox_callback($post){
 
 <div id="bafg_gallery_content" class="bafg-tabcontent" style="display: block;">
     <table class="bafg-option-table">
-        <?php
-            // Noncename needed to verify where the data originated
-            wp_nonce_field( 'bafg_meta_box_nonce', 'bafg_meta_box_noncename' );
-        ?>
+        
         <?php
         ob_start();
         ?>
@@ -344,6 +341,10 @@ function bafg_metabox_callback($post){
         </tr>
     </table>
 </div>
+<?php
+	// Noncename needed to verify where the data originated
+	wp_nonce_field( 'bafg_meta_box_nonce', 'bafg_meta_box_noncename' );
+?>
 <?php
 
 $contents = ob_get_clean();

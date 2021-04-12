@@ -451,7 +451,7 @@
 }
 
 .twentytwenty-vertical .design-1 .handle-trnasf {
-	margin-top: -20.5px;
+	margin-top: -18.5px;
 }
 
 .twentytwenty-horizontal .design-1 .handle-trnasf {
@@ -473,14 +473,14 @@
 }
 
 .twentytwenty-vertical .design-1 .twentytwenty-up-arrow {
-	top: 24px !important;
-	left: 25px !important;
+	top: 19px !important;
+	left: 22px !important;
 	transform: rotate(-45deg);
 }
 
 .twentytwenty-vertical .design-1 .twentytwenty-down-arrow {
-	top: 20px;
-	left: 26px;
+	top: 19px;
+	left: 25px;
 }
 
 .twentytwenty-vertical .design-1 .twentytwenty-handle::before,
@@ -517,12 +517,12 @@
 }
 
 .elementor-widget-container .twentytwenty-horizontal .design-1 .handle-trnasf {
-	margin-left: -18px;
+	margin-left: -19px;
 }
 
 .elementor-widget-container .twentytwenty-wrapper.twentytwenty-horizontal .handle-trnasf::after {
-	top: 0px;
-	right: 0px;
+	top: 1px;
+	right: 1px;
 }
 
 .elementor-widget-container .twentytwenty-wrapper.twentytwenty-horizontal .handle-trnasf::before {
@@ -530,12 +530,12 @@
 	right: 19px;
 }
 
+/*
 .elementor-widget-container .design-2 .twentytwenty-handle {
 	margin-left: -11px !important;
 }
-
+*/
 .elementor-widget-container .twentytwenty-right-arrow {
-	border-left: 6px solid white;
 	right: 50%;
 	margin-right: -17px;
 }
