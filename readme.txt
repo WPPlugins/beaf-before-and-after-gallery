@@ -4,7 +4,7 @@ Donate link:
 Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
 Requires at least: 4.0
 Tested up to: 5.7
-Stable tag: 3.1.0
+Stable tag: 3.1.1
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -200,6 +200,10 @@ Yes, We provide full support on the WordPress.org forums. You can also post ques
 
 
 == Changelog ==
+
+= 3.1.1 - 12/04/2021 =
+
+- Fixed: Minor Style Issues
 
 = 3.1.0 - 1/04/2021 =
 
