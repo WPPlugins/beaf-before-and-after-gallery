@@ -66,7 +66,7 @@
 		<label for="bafg_filter_gallery_shortcode"><?php echo esc_html__( 'Shortcode:', 'bafg' ); ?></label>
 		<input id="bafg_filter_gallery_shortcode" type="text" value="" readonly>
 		<div id="bafg_filter_gallery_shortcode_copy_alert"><?php echo esc_html__( 'Shortcode Copied!', 'bafg' ); ?></div>
-		<div class="bafg-upgrade-to-pro"><a href="#">Upgrade to pro!</a></div>
+		<div class="bafg-upgrade-to-pro"><a target="_blank" href="https://live.themefic.com/beaf/pro">Upgrade to pro!</a></div>
 
 	</div>
 
@@ -105,7 +105,7 @@
 
 			<input id="bafg_filter_gallery_shortcode_generator" class="button button-primary" type="submit" value="Save">
 
-			<div class="bafg-upgrade-to-pro"><a href="#">Upgrade to pro!</a></div>
+			<div class="bafg-upgrade-to-pro"><a target="_blank" href="https://live.themefic.com/beaf/pro">Upgrade to pro!</a></div>
 			<?php
 				// Noncename needed to verify where the data originated
 				wp_nonce_field( 'bafg_filter_gallery_nonce', 'bafg_filter_gallery_noncename' );

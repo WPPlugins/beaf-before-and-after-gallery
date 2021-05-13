@@ -168,7 +168,7 @@ function bafg_metabox_callback($post){
         ob_start();
         ?>
         <tr>
-            <td class="bafg-option-label"><label for="bafg_before_after_style"><?php echo esc_html__('BEAF template Style','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+            <td class="bafg-option-label"><label for="bafg_before_after_style"><?php echo esc_html__('BEAF Template Style','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
                     </div></label>
             </td>
             <td class="bafg-option-content">
@@ -199,7 +199,7 @@ function bafg_metabox_callback($post){
                 
                 ?>
                 <input type="text" class="regular-text" name="bafg_default_offset" id="bafg_default_offset" value="<?php echo esc_attr($bafg_default_offset); ?>">
-                <p><?php echo esc_html__('How much of the before image is visible when the page loads. (ex: 0.7)','bafg'); ?></p>
+                <p><?php echo esc_html__('How much of the before image is visible when the page loads. (e.g: 0.7)','bafg'); ?></p>
             </td>
         </tr>
         <tr>
@@ -339,6 +339,49 @@ function bafg_metabox_callback($post){
             ?>
             <td class="bafg-option-content"><input id="bafg_after_label_color" class="bafg-color-field" type="text" name="bafg_after_label_color" value="<?php echo esc_attr($bafg_after_label_color); ?>" /></td>
         </tr>
+        
+        <?php
+        ob_start();
+        ?>
+        <tr>
+            <td class="bafg-option-label"><label for="bafg_custom_height_width"><?php echo esc_html__('Custom Width_Height','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+            </td>
+            <td class="bafg-option-content">
+                <label for="bafg_width"><input style="width:100px" type="text" id="bafg_width" name="bafg_width" placeholder="100%"> Width</label>
+                <br>
+                <br>
+                <label for="bafg_height"><input style="width:100px" type="text" id="bafg_height" name="bafg_height" placeholder="auto"> Height</label>
+                
+                <p><?php echo esc_html__('Set a specific height and width for this slider. (e.g: 100% or 400px)','bafg'); ?></p>
+            </td>
+        </tr>
+        <?php 
+        $bafg_custom_height_width = ob_get_clean();
+        echo apply_filters( 'bafg_custom_height_width', $bafg_custom_height_width, $post );
+        ?>
+        
+        <?php
+        ob_start();
+        ?>
+        <tr>
+            <td class="bafg-option-label"><label for="bafg_slider_alignment"><?php echo esc_html__('Alignment','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+            </td>
+            <td class="bafg-option-content">
+                <select name="bafg_slider_alignment" id="bafg_slider_alignment">
+                    <option value="">Default</option>
+                    <option value="left">Left</option>
+                    <option value="right">Right</option>
+                    <option value="center">Center</option>
+                </select>
+            </td>
+        </tr>
+        <?php 
+        $bafg_slider_alignment = ob_get_clean();
+        echo apply_filters( 'bafg_slider_alignment', $bafg_slider_alignment, $post );
+        ?>
+        
     </table>
 </div>
 <?php

@@ -169,6 +169,10 @@
 	display: block;
 }
 
+.bafg-option-table tr:last-child {
+	border-bottom: 0;
+}
+
 .bafg-option-label label {
 	font-weight: 600;
 }
