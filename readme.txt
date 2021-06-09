@@ -1,10 +1,10 @@
 === Ultimate Before After Image Slider & Gallery - BEAF ===
-Contributors: themefic, raihan143, kamrul0424
+Contributors: themefic, raihan143, kamrul0424, hasanet
 Donate link: 
 Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
 Requires at least: 4.0
-Tested up to: 5.7.1
-Stable tag: 3.2.0
+Tested up to: 5.7.2
+Stable tag: 3.2.1
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -100,7 +100,9 @@ There is also a pro version of this plugin. You will get more features and advan
 
 * **Single Image Slider Effects:** The Single image has filter effects like <a href="https://live.themefic.com/beaf/pro/#grayscale">Grayscale</a>, <a href="https://live.themefic.com/beaf/pro/#blur">Blur</a>, <a href="https://live.themefic.com/beaf/pro/#saturate">Saturate</a>, <a href="https://live.themefic.com/beaf/pro/#sepia">Sepia</a> etc. The filter can be added on Before or After image.
 
-* **<a href="https://live.themefic.com/beaf/pro/#auto-slide">Auto Slide</a>:** The Slider will slide automatically.
+* **<a href="https://live.themefic.com/beaf/pro/#single-image">Single Image Slider</a>:** You can make slider using a single image.
+
+* **Custom Width - Height - Alignment:** Setup Custom Width - Height - Alignment for each slider.
 
 * **Disable slider handle:** You can easily disable slider handle.
 
@@ -200,6 +202,10 @@ Yes, We provide full support on the WordPress.org forums. You can also post ques
 
 
 == Changelog ==
+
+= 3.2.1 - 13/05/2021 =
+
+- Check: WordPress 5.7.2 compatibility
 
 = 3.2.0 - 29/04/2021 =
 
