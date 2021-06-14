@@ -1,9 +1,9 @@
 <?php
 /**
  * Plugin Name: Ultimate Before After Image Slider & Gallery - BEAF
- * Plugin URI: https://themefic.com/plugins/beaf/
+ * Plugin URI: https://live.themefic.com/beaf/
  * Description: Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery. Elementor Supported.
- * Version: 3.2.1
+ * Version: 3.3.0
  * Author: Themefic
  * Author URI: https://themefic.com/
  * License: GPL-2.0+
@@ -58,9 +58,19 @@ class BAFG_Before_After_Gallery {
         add_action('admin_menu', array( $this, 'bafg_register_submenu_page' ) );
         
         /*
+        * Require bafg wp widget
+        */
+        require_once('inc/widget/bafg-widget.php');
+        
+        /*
         * Require elementor widget
         */
         require_once('inc/bafg-elementor/bafg-elementor.php');
+        
+        /* 
+        * Filter the single_template with our custom function
+        */
+        add_filter('single_template', array( $this, 'bafg_custom_single_template') );
     }
     
     /*
@@ -101,9 +111,14 @@ class BAFG_Before_After_Gallery {
                     'not_found_in_trash' => __( 'No slider found in Trash.', 'bafg' ),
                 ),
                 'has_archive' => true,
-                'public' => true,
-                'rewrite' => array('slug' => 'bafg'),
-                'supports' => array('title'),
+                'public' => false,
+				'publicly_queryable' => true,
+				'show_ui' => true,
+				'exclude_from_search' => true,
+				'show_in_nav_menus' => false,
+				'has_archive' => false,
+				'rewrite' => false,
+                'supports' => apply_filters('bafg_post_type_supports', array('title')),
                 'menu_icon'  => 'dashicons-format-gallery'
             )
         );
@@ -192,48 +207,49 @@ class BAFG_Before_After_Gallery {
 
 		if(get_post_status($id) == 'publish' ) :
 			?>
-		<div class="bafg-twentytwenty-container <?php echo esc_attr('slider-'.$id.''); ?> <?php if(get_post_meta($id, 'bafg_custom_color', true) == 'yes') echo 'bafg-custom-color'; ?>" bafg-orientation="<?php echo esc_attr($orientation); ?>" bafg-default-offset="<?php echo esc_attr($offset); ?>" bafg-before-label="<?php echo esc_attr($before_label); ?>" bafg-after-label="<?php echo esc_attr($after_label); ?>" bafg-overlay="<?php echo esc_attr($overlay); ?>" bafg-move-slider-on-hover="<?php echo esc_attr($move_slider_on_hover); ?>" bafg-click-to-move="<?php echo esc_attr($click_to_move); ?>">
-			<img src="<?php echo esc_url($b_image); ?>" alt="Before Image">
-			<img src="<?php echo esc_url($a_image); ?>" alt="After Image">
-		</div>
-		<style>
-			<?php $bafg_before_label_background= !empty(get_post_meta($id, 'bafg_before_label_background', true)) ? get_post_meta($id, 'bafg_before_label_background', true) : '';
+<div class="bafg-twentytwenty-container <?php echo esc_attr('slider-'.$id.''); ?> <?php if(get_post_meta($id, 'bafg_custom_color', true) == 'yes') echo 'bafg-custom-color'; ?>" bafg-orientation="<?php echo esc_attr($orientation); ?>" bafg-default-offset="<?php echo esc_attr($offset); ?>" bafg-before-label="<?php echo esc_attr($before_label); ?>" bafg-after-label="<?php echo esc_attr($after_label); ?>" bafg-overlay="<?php echo esc_attr($overlay); ?>" bafg-move-slider-on-hover="<?php echo esc_attr($move_slider_on_hover); ?>" bafg-click-to-move="<?php echo esc_attr($click_to_move); ?>">
+    <img src="<?php echo esc_url($b_image); ?>" alt="Before Image">
+    <img src="<?php echo esc_url($a_image); ?>" alt="After Image">
+</div>
+<style>
+    <?php $bafg_before_label_background= !empty(get_post_meta($id, 'bafg_before_label_background', true)) ? get_post_meta($id, 'bafg_before_label_background', true) : '';
 
-			$bafg_before_label_color= !empty(get_post_meta($id, 'bafg_before_label_color', true)) ? get_post_meta($id, 'bafg_before_label_color', true) : '';
+    $bafg_before_label_color= !empty(get_post_meta($id, 'bafg_before_label_color', true)) ? get_post_meta($id, 'bafg_before_label_color', true) : '';
 
-			$bafg_after_label_background= !empty(get_post_meta($id, 'bafg_after_label_background', true)) ? get_post_meta($id, 'bafg_after_label_background', true) : '';
+    $bafg_after_label_background= !empty(get_post_meta($id, 'bafg_after_label_background', true)) ? get_post_meta($id, 'bafg_after_label_background', true) : '';
 
-			$bafg_after_label_color= !empty(get_post_meta($id, 'bafg_after_label_color', true)) ? get_post_meta($id, 'bafg_after_label_color', true) : '';
+    $bafg_after_label_color= !empty(get_post_meta($id, 'bafg_after_label_color', true)) ? get_post_meta($id, 'bafg_after_label_color', true) : '';
 
-			?><?php if( !empty($bafg_before_label_background) || !empty($bafg_before_label_color)) {
-				?>.<?php echo 'slider-'.$id.'';
+    ?><?php if( !empty($bafg_before_label_background) || !empty($bafg_before_label_color)) {
+        ?>.<?php echo 'slider-'.$id.'';
 
-				?>.twentytwenty-before-label::before {
-					background: <?php echo esc_attr($bafg_before_label_background);
-					?>;
-					color: <?php echo esc_attr($bafg_before_label_color);
-					?>;
-				}
+        ?>.twentytwenty-before-label::before {
+            background: <?php echo esc_attr($bafg_before_label_background);
+            ?>;
+            color: <?php echo esc_attr($bafg_before_label_color);
+            ?>;
+        }
 
-				<?php
-			}
+        <?php
+    }
 
-			?><?php if( !empty($bafg_after_label_background) || !empty($bafg_after_label_color)) {
-				?>.<?php echo 'slider-'.$id.'';
+    ?><?php if( !empty($bafg_after_label_background) || !empty($bafg_after_label_color)) {
+        ?>.<?php echo 'slider-'.$id.'';
 
-				?>.twentytwenty-after-label::before {
-					background: <?php echo esc_attr($bafg_after_label_background);
-					?>;
-					color: <?php echo esc_attr($bafg_after_label_color);
-					?>;
-				}
+        ?>.twentytwenty-after-label::before {
+            background: <?php echo esc_attr($bafg_after_label_background);
+            ?>;
+            color: <?php echo esc_attr($bafg_after_label_color);
+            ?>;
+        }
 
-				<?php
-			}
+        <?php
+    }
 
-			?>
-		</style>
-		<?php
+    ?>
+
+</style>
+<?php
 		endif;
 		
         return ob_get_clean();
@@ -249,7 +265,8 @@ class BAFG_Before_After_Gallery {
         extract( shortcode_atts(array(
             'category' => '',
             'column' => '',
-            'items' => -1
+            'items' => -1,
+			'info'	=> ''
         ), $atts) );
 		
 		
@@ -283,8 +300,20 @@ class BAFG_Before_After_Gallery {
 			}
 
 			?>
-			<div class="bafg-row">
-			<?php
+<?php $gallery_id = rand(10, 200); ?>
+<?php if($info != 'true'): ?>
+<style>
+    .bafg-gallery-row.gallery-id-<?php echo esc_attr($gallery_id);
+
+    ?>.bafg-slider-info {
+        display: none !important
+    }
+
+</style>
+<?php endif; ?>
+
+<div class="bafg-row bafg-gallery-row gallery-id-<?php echo esc_attr($gallery_id); ?>">
+    <?php
 			while ( $gallery_query->have_posts() ) :
 				$gallery_query->the_post();
 
@@ -294,12 +323,29 @@ class BAFG_Before_After_Gallery {
 
 			endwhile;
 			?>
-			</div>
-			<?php
+</div>
+<?php
 			wp_reset_postdata();
 		}
 		
         return ob_get_clean();
+    }
+    
+    
+
+    public function bafg_custom_single_template($single) {
+
+        global $post;
+
+        /* Checks for single template by post type */
+        if ( $post->post_type == 'bafg' ) {
+            if ( file_exists( plugin_dir_path( __FILE__ ) . 'inc/templates/single-bafg.php' ) ) {
+                return plugin_dir_path( __FILE__ ) . 'inc/templates/single-bafg.php';
+            }
+        }
+
+        return $single;
+
     }
 
 }

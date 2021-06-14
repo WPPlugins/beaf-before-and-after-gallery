@@ -67,9 +67,19 @@ function bafg_auto_slide_conditional_field(){
     }
 }
 
+function bafg_readmore_alignment_field(){
+    var bafg_width = jQuery('#bafg_slider_info_readmore_button_width option:selected').val();
+    if (bafg_width == 'full-width') {
+        jQuery('.bafg_slider_info_readmore_alignment').hide();
+    } else {
+        jQuery('.bafg_slider_info_readmore_alignment').show();
+    }
+}
+
 jQuery(document).ready(function(){
     bafg_before_after_method_conditional_field();
     bafg_auto_slide_conditional_field();
+	bafg_readmore_alignment_field();
 });
 
 jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
@@ -78,6 +88,10 @@ jQuery('input:radio[name=bafg_before_after_method]').on('change', function () {
 
 jQuery('input:radio[name=bafg_auto_slide]').on('change', function () {
     bafg_auto_slide_conditional_field();
+});
+
+jQuery('#bafg_slider_info_readmore_button_width').on('change', function(){
+	bafg_readmore_alignment_field();
 });
 
 
@@ -172,6 +186,7 @@ jQuery('#bafg_gallery_generator #bafg_gallery_shortcode_generator').on( 'click',
 	var cata_field = jQuery('#bafg_gallery_generator #bafg_gallery_cata');
 	var cata_id = cata_field.val();
 	var items_field = jQuery('#bafg_gallery_generator #bafg_gallery_item');
+	var info_val = jQuery('#bafg_gallery_generator #bafg_gallery_info');
 	var items = items_field.val();
     
     if( cata_id == '' ){
@@ -194,8 +209,13 @@ jQuery('#bafg_gallery_generator #bafg_gallery_shortcode_generator').on( 'click',
     if( items != '' ){
         var max_items = ' items='+items+'';
     }
+
+	var slider_info = '';
+	if( info_val.is(":checked") ) {
+		var slider_info = ' info=true';
+	}
     
-	var bafg_shortcode = '[bafg_gallery category='+cata_id+' column='+column+''+max_items+']';
+	var bafg_shortcode = '[bafg_gallery category='+cata_id+' column='+column+''+max_items+''+slider_info+']';
 	jQuery('#bafg_gallery_generator #bafg_gallery_shortcode').val(bafg_shortcode).focus();
 	
 } );

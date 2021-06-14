@@ -607,5 +607,47 @@
 		width: 100%;
 		float: none;
 	}
+}
 
+/*
+* Slider info style
+*/
+
+.bafg-container {
+	padding-right: 15px;
+	padding-left: 15px;
+	margin-right: auto;
+	margin-left: auto;
+}
+
+@media (min-width: 768px) {
+	.bafg-container {
+		width: 750px;
+	}
+}
+
+@media (min-width: 992px) {
+	.bafg-container {
+		width: 970px;
+	}
+}
+
+@media (min-width: 1200px) {
+	.bafg-container {
+		width: 1170px;
+	}
+}
+
+.bafg-single-page {
+	margin: 50px 0;
+}
+
+.bafg-slider-title {
+	margin: 20px 0 15px 0;
+	font-size: 26px;
+	padding: 0
+}
+
+.bafg-slider-description {
+	font-size: 15px;
 }

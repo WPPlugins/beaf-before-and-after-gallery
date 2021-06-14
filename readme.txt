@@ -4,7 +4,7 @@ Donate link:
 Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
 Requires at least: 4.0
 Tested up to: 5.7.2
-Stable tag: 3.2.1
+Stable tag: 3.3.0
 Requires PHP: 5.4
 License: GPL-2.0+
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -67,13 +67,13 @@ Here are the most important features of BEAF. If you need any further informatio
 
 * **Speed optimized:** Compatible with any lazy load plugins. It also works with WEBP images.
 
-* **SEO Friendly:** Support WP Image alt as image alt and title.
+* **SEO Friendly:** Support WP Image alt as image alt and title. Also, no custo
 
-* **Live Preview:** See the preview of the slider/gallery while editing (Coming soon)
+* **Live Preview:** See the preview of the slider/gallery while editing
 
-* **Widget Support:** Add before-after on widgets. (Coming soon)
+* **Widget Support:** Add before-after through widgets.
 
-* **Flexible Image** — You can use any image size. (Coming Soon)
+* **Flexible Image** — You can use any image size.
 
 <hr>
 
@@ -202,6 +202,15 @@ Yes, We provide full support on the WordPress.org forums. You can also post ques
 
 
 == Changelog ==
+
+= 3.3.0 - 09/06/2021 =
+
+- Added a Widget called BEAF Slider to display the slider in the sidebar.
+- Fixed Slider Preview page.
+- Enabled Live Preview
+- Removed BEAF Custom Post Type URL Generation for SEO Purpose.
+- Added title, description and Read more link for BEAF slider or gallery (Pro Version).
+- Updated Gallery Generator
 
 = 3.2.1 - 13/05/2021 =
 

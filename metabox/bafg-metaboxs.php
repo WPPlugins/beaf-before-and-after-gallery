@@ -105,6 +105,51 @@ function bafg_metabox_callback($post){
         <?php
         ob_start();
         ?>
+        <tr class="bafg-row-before-after-title">
+            <td class="bafg-option-label"><label>Slider Title <div class="bafg-tooltip"><span>?</span>
+                        <div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label></td>
+            <td class="bafg-option-content">
+                <input type="text" class="regular-text" name="bafg_slider_title" id="bafg_slider_title" placeholder="Optional">
+            </td>
+        </tr>
+        <?php
+        $show_title = ob_get_clean();
+        echo apply_filters( 'bafg_show_title', $show_title, $post );
+        ?>
+        <?php
+        ob_start();
+        ?>
+        <tr class="bafg-row-before-after-description">
+            <td class="bafg-option-label"><label>Slider Description <div class="bafg-tooltip"><span>?</span>
+                        <div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label></td>
+            <td class="bafg-option-content">
+                <textarea type="text" class="regular-text" name="bafg_slider_description" id="bafg_slider_description" rows="6" placeholder="Optional"></textarea>
+            </td>
+        </tr>
+        <?php
+        $show_description = ob_get_clean();
+        echo apply_filters( 'bafg_show_description', $show_description, $post );
+        ?>
+        <?php
+        ob_start();
+        ?>
+        <tr class="bafg-row-before-after-read-more">
+			<td class="bafg-option-label"><label>Read More Link <div class="bafg-tooltip"><span>?</span>
+                        <div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label></td>
+			<td class="bafg-option-content">
+				<input type="text" class="regular-text" name="bafg_readmore_link" id="bafg_readmore_link" placeholder="Optional">
+			</td>
+		</tr>
+        <?php
+        $bafg_show_readmore = ob_get_clean();
+        echo apply_filters( 'bafg_show_readmore', $bafg_show_readmore, $post );
+        ?>
+        <?php
+        ob_start();
+        ?>
         <tr class="bafg_filter_style" style="display: none">
             <td class="bafg-option-label"><label for="bafg_filter_style">Select Filter Effect <div class="bafg-tooltip"><span>?</span>
                         <div class="bafg-tooltip-info">Pro feature! <br>If you use one image to make a slider, then you can use an effect.</div>
@@ -380,6 +425,115 @@ function bafg_metabox_callback($post){
         <?php 
         $bafg_slider_alignment = ob_get_clean();
         echo apply_filters( 'bafg_slider_alignment', $bafg_slider_alignment, $post );
+        ?>
+        
+        <?php
+        ob_start();
+        ?>
+        <tr>
+            <td class="bafg-option-label"><label for=""><?php echo esc_html__('Heading','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+            </td>
+            <td class="bafg-option-content">
+                <label for="bafg_slider_info_heading_font_size">Font Size</label><br>
+                <input type="text"> (E.g: 22px)
+                <br>
+                <br>
+                <label for="bafg_slider_info_heading_font_color">Color</label><br>
+                <input type="text" class="bafg-color-field">
+                <br>
+                <br>
+                <label for="bafg_slider_info_heading_alignment">Alignment</label><br>
+                <select id="bafg_slider_info_heading_alignment">
+                    <option value="">Default</option>
+                    <option value="">Left</option>
+                    <option value="">Right</option>
+                    <option value="">Center</option>
+                </select>
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="bafg-option-label"><label for=""><?php echo esc_html__('Description','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+            </td>
+            <td class="bafg-option-content">
+                <label for="bafg_slider_info_desc_font_size">Font Size</label><br>
+                <input type="text"> (E.g: 15px)
+                <br>
+                <br>
+                <label for="bafg_slider_info_desc_font_color">Color</label><br>
+                <input type="text" class="bafg-color-field">
+                <br>
+                <br>
+                <label for="bafg_slider_info_desc_alignment">Alignment</label><br>
+                <select id="bafg_slider_info_desc_alignment">
+                    <option value="">Default</option>
+                    <option value="">Left</option>
+                    <option value="">Right</option>
+                    <option value="">Center</option>
+                </select>
+            </td>
+        </tr>
+        
+        <tr>
+            <td class="bafg-option-label"><label for=""><?php echo esc_html__('Read More Button','bafg'); ?><div class="bafg-tooltip"><span>?</span><div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+            </td>
+            <td class="bafg-option-content">
+                <label for="bafg_slider_info_readmore_font_size">Font Size</label><br>
+                <input type="text"> (E.g: 15px)
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_font_color">Color</label><br>
+                <input type="text" class="bafg-color-field">
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_bg_color">Background Color</label><br>
+                <input type="text" class="bafg-color-field">
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_hover_font_color">Hover Color</label><br>
+                <input type="text" class="bafg-color-field">
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_hover_bg_color">Hover Background Color</label><br>
+                <input type="text" class="bafg-color-field">
+                
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_button_padding_top_bottom">Padding Top Bottom</label><br>
+                <input id="bafg_slider_info_readmore_button_padding_top_bottom" type="text"> (E.g: 15px) 
+
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_button_padding_left_right">Padding Left Right</label><br>
+                
+                <input id="bafg_slider_info_readmore_button_padding_left_right" type="text"> (E.g: 15px) 
+                
+                <br>
+                <br>
+                <label for="bafg_slider_info_readmore_button_width">Button Width</label><br>
+                <select id="bafg_slider_info_readmore_button_width">
+                    <option value="">Default</option>
+                    <option value="full-width">Full Width</option>
+                </select>
+                <br>
+                <br>
+                <div class="bafg_slider_info_readmore_alignment">
+					<label for="bafg_slider_info_readmore_alignment">Alignment</label><br>
+					<select id="bafg_slider_info_readmore_alignment">
+						<option value="">Default</option>
+						<option value="">Left</option>
+						<option value="">Right</option>
+						<option value="">Center</option>
+					</select>
+                </div>
+            </td>
+        </tr>
+        <?php 
+        $bafg_slider_slider_info_styles = ob_get_clean();
+        echo apply_filters( 'bafg_slider_slider_info_styles', $bafg_slider_slider_info_styles, $post );
         ?>
         
     </table>

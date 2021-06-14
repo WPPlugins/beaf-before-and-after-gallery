@@ -26,7 +26,11 @@
 		</select>
 		<label for="bafg_gallery_item"><?php echo esc_html__( 'Max Items:', 'bafg' ); ?></label>
 		<input id="bafg_gallery_item" type="text" value="" placeholder="Unlimited">
-
+		
+		<label for="bafg_gallery_info" class="bafg_gallery_info"><input id="bafg_gallery_info" type="checkbox" <?php echo apply_filters('bafg_gallery_info_attrs','disabled'); ?> > <?php echo esc_html__( 'Display Slider Title, Description and Read more link', 'bafg' ); ?><div class="bafg-tooltip"><span>?</span>
+                        <div class="bafg-tooltip-info">Pro feature!</div>
+                    </div></label>
+		
 		<input id="bafg_gallery_shortcode_generator" class="button button-primary" type="submit" value="Generate Shortcode">
 
 		<label for="bafg_gallery_shortcode"><?php echo esc_html__( 'Shortcode:', 'bafg' ); ?></label>
@@ -60,6 +64,8 @@
 			<option value="<?php echo esc_attr('3'); ?>"><?php echo esc_html__( '3 Columns', 'bafg' ); ?></option>
 			<option value="<?php echo esc_attr('4'); ?>"><?php echo esc_html__( '4 Columns', 'bafg' ); ?></option>
 		</select>
+
+		<label for="bafg_filter_gallery_info" class="bafg_filter_gallery_info"><input id="bafg_filter_gallery_info" type="checkbox"> <?php echo esc_html__( 'Display Slider Title, Description and Read more link', 'bafg' ); ?></label>
 
 		<input id="bafg_filter_gallery_shortcode_generator" class="button button-primary" type="submit" value="Generate Shortcode">
 

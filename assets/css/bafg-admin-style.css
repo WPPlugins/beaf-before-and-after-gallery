@@ -282,7 +282,11 @@ ul.orientation-style li {
 	border-radius: 4px;
 	box-sizing: border-box;
 }
-
+.bafg_gallery_info,
+.bafg_filter_gallery_info{
+	margin: 5px 0;
+	display: block;
+}
 #bafg_gallery_generator input[type=submit],
 #bafg_filter_gallery_style input[type=submit],
 #bafg_filter_gallery_generator input[type=submit] {
