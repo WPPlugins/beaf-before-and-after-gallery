@@ -11,7 +11,7 @@ final class BAFG_Elementor {
 	 */
 	public function __construct() {
 		// Init
-		add_action( 'plugins_loaded', array( $this, 'init' ) );
+		add_action( 'init', array( $this, 'init' ) );
 	}
 
 	/**
@@ -27,7 +27,7 @@ final class BAFG_Elementor {
 		}
         
 		// Once we get here, We have passed all validation checks so we can safely include our plugin
-		require_once( 'bafg-register.php' );
+		require_once( plugin_dir_path( __FILE__ ) . 'bafg-register.php' );
 	}
 
 }

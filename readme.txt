@@ -1,63 +1,129 @@
 === Ultimate Before After Image Slider & Gallery - BEAF ===
-Contributors: themefic, raihan143, kamrul0424, hasanet
-Donate link: 
-Tags: before after, before after wordpress, before after elementor, before after slider wordpress, wordpress before and after slider, before after wordpress plugin, before after gallery, before after slider, before after image, twentytwenty, jquery twentytwenty, wordpress before after slider, elementor before and after slider, before and after wordpress plugin, wordpress before after gallery
-Requires at least: 4.0
-Tested up to: 5.7.2
-Stable tag: 3.3.0
-Requires PHP: 5.4
-License: GPL-2.0+
+Contributors: themefic, hasanet, mdashikul, hemelhasan, kamrul0424
+Tags: before after, before after elementor, before after slider, before and after slider, elementor before and after slider
+Requires at least: 6.8
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 4.7.23
+License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Want to show comparison of two images? With BEAF, you can easily create before and after image slider or image gallery. Elementor Supported.
+Need a Before After Image Comparison slider? Create your before and after slider with BEAF. Addon for Elementor Before and After Slider is included.
 
 == Description ==
 
-Looking for a WordPress Before and After Slider & Gallery Plugin? Want to show comparison of two images?  BEAF is the Ultimate Before After WordPress Plugin with which you can easily create beautiful Before After Image comparison Slider or Gallery. 
+= A Simple and Flexible Before After Image Slider & Gallery Plugin for WordPress =
 
-BEAF let’s you add unlimited numbers of Before After Slider & Gallery in WordPress. You heard it right, unlimited for FREE. BEAF also comes up with premium high-quality features that will help you showcase your portfolio in a better way than others.
+👉 Official Demo Link: [BEAF Live Preview](https://themefic.com/plugins/beaf/?utm_source=wp_readme&utm_medium=beaf_top_slot&utm_campaign=demo_link)
+👉 Explore Pro: [Play with Backend Options](https://themefic.com/plugins/beaf/pro/backend-demo/?utm_source=wp_readme&utm_medium=beaf_top_slot&utm_campaign=pro_backend)
+👉 BEAF Pro Version: [Check Pro](https://themefic.com/plugins/beaf/pro/?utm_source=wp_readme&utm_medium=beaf_top_slot&utm_campaign=pro_link)
+👉 Documentation: [Written Installation Guide](https://themefic.com/docs/beaf/?utm_source=wp_readme&utm_medium=beaf_top_slot&utm_campaign=plugin_docs)
+👉 Video Guide: [Complete Step by Step Guide](https://www.youtube.com/playlist?list=PLY0rtvOwg0ynodV0sVmSRX1OPCSs9mzhz)
+👉 Get Support: [Click Here](https://portal.themefic.com/support/?utm_source=wp_readme&utm_medium=beaf_top_slot&utm_campaign=plugin_support)
+👉 Join Our FB Community: [BEAF Facebook Group](https://facebook.com/groups/beaf.wp)
 
-<strong>Demo Link </strong>
-> <strong><a href="https://live.themefic.com/beaf/" target="_blank">Check out the demo</a></strong> to see it in action!
+Looking for a WordPress Before and After Slider & Gallery plugin? BEAF helps you easily create image comparison sliders for Elementor, Gutenberg, Bricks, WP Bakery, and other page builders. With BEAF, you can effortlessly create a stunning Before and After image comparison slider for elementor, gutenberg, bricks, wp bakery or any page builder or block editor. The best part? You can add an unlimited number of sliders and galleries to your WordPress site—for free!
 
-With this Before and After WordPress plugin, You can showcase your before and after work by comparing two before and after images. 
+BEAF also provides advanced features in the Pro version to help you showcase your Before After image portfolio more effectively. This all-in-one Before and After Slider WordPress plugin is packed with a full range of basic to advanced options, giving you everything you need to create eye-catching and beautiful image comparison sliders aka Before After slider:
 
-> We believe the free version is good enough for most business. However, we have a **Pro version** of this plugin which has more advanced features including **4 Awesome looking Preview Styles, Before-After with Single Image, Multi-Columns Filterable Gallery, Auto Slide** and many more.
+* Horizontal or Vertical layout
+* Multi-Column Before and After Gallery
+* Title, Description & Read More button
+* Alt tag on each image for Better SEO
+* Label Color and Background Change
+* Disable Overlay
+* Mouse Hover Options
+* Easy-to-use option panel
+* Shortcode generator
+* 10 Preview Styles (Pro)
+* Filterable Before – After Gallery (Pro)
+* Before After Video Slider (Pro)
+* 3 Images Before After Slider (Pro)
+* Single Image Slider (Pro)
+* Watermark for Before After Images (Pro)
+* Titles, Description & Read More Button on Single Image BEAF, Gallery and Filterable Gallery (Pro)
+* Custom Width – Height – Alignment (Pro)
+* Auto Slider (Pro)
+* On Scroll Slider (Pro)
+* Change Read More text (Pro)
+* Disable slider handle (Pro)
+* Uploaded Before After Image Preview Without Login(Pro)
 
-> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Check BEAF Pro</a></strong>
+**Demo Link**
+> [Check out the demo](https://themefic.com/plugins/beaf/?utm_source=wp_readme&utm_medium=beaf_bottom_slot&utm_campaign=demo_link) to see it in action!
 
-### How It works:
-<iframe width="560" height="315" src="https://www.youtube.com/embed/MLkJ1jL-TZM" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+With this Before After WordPress plugin, You can showcase your portfolio by comparing two before and after images. 
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/Uq3qlVdD_dY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+**Pro Version**
 
-Want to know all the latest news and be a part of the BEAF community? Join our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook Community group!</a>
+> [Check BEAF Pro](https://themefic.com/plugins/beaf/pro/?utm_source=wp_readme&utm_medium=beaf_bottom_slot&utm_campaign=demo_link)
+
+We believe the free version is good enough for most businesses. However, we have a **Pro version** of this plugin which has more advanced features including **10 Awesome looking Preview Styles, Before-After with Single Image, 3 Images comparison slider, Before After Video Slider, Multi-Columns Filterable Gallery, Auto Slide, On Scroll Slide** and many more.
+
+### Video Tutorials:
+
+[youtube https://www.youtube.com/watch?v=h99G8fKVKZQ]
+
+[youtube https://www.youtube.com/watch?v=Z82qj9ObId4]
+
+[youtube https://www.youtube.com/watch?v=sO8_u_d4KGg]
+
+[youtube https://www.youtube.com/watch?v=3IeVJ9bmPeE]
+
+[youtube https://www.youtube.com/watch?v=btZTh7CKjvI]
 
 <hr>
+
+### Before After for WooCommerce:
+Do you need a before and after image slider for WooCommerce? Then check this plugin of ours [here](https://wordpress.org/plugins/before-after-for-woocommerce).
 
 ### Features:
 
 Here are the most important features of BEAF. If you need any further information, please feel free to contact us. Below are the best offerings of BEAF:
 
-* **<a href="https://live.themefic.com/beaf/#multiple-layout">Multiple layout</a>:** Display images in Horizontal or Vertical layout.
+= Multiple layout  =
 
-* **Option Panel:** BEAF has built in easy-to-use option panel. You can add or remove any options from this panel.
+Display Sliders in Horizontal or Vertical Layout. [Click here](https://themefic.com/plugins/beaf/#multiple-layout) for a quick preview.
 
-* **<a href="https://live.themefic.com/beaf/#gallery">Before - After Gallery</a>:** Create 2 Columns, 3 Columns and 4 Columns Before After Gallery in WordPress with BEAF
+= Before and After Gallery  =
 
-* **<a href="https://live.themefic.com/beaf/#label-change">Label Change</a>:** Change the Label of Before-After to something you want.
+Create 2 Columns, 3 Columns, and 4 Columns Before After Gallery in WordPress with BEAF. [Click here](https://themefic.com/plugins/beaf/#gallery) for a quick preview.
 
-* **<a href="https://live.themefic.com/beaf/#color-change">Label Color Change</a>:** You can easily change the color and background of Label.
+= Titles, Description & Read More Button =
 
-* **<a href="https://live.themefic.com/beaf/#no-overlay">Disable Overlay</a>:** You can disable the overlay from the options Panel.
+You can add the Title, Description & Read More buttons on all the above Preview Styles. Note that, from backend, you can show/hide any/all of the 3 fields (title, description & read more). You can also edit styles (color, font size, alignment) of all 3 fields as shown below. [Click here](https://themefic.com/plugins/beaf/#title-desc) for a quick preview.
 
-* **Unlimited Slider:** You can create unlimited number of slider
+= Label Change =
 
-* **<a href="https://live.themefic.com/beaf/#mouse-hover">Mouse Hover</a>:** You can move slider on Mouse hover.
+You can easily change the Label of Before-After to something you want from BEAF's Option panel. [Click here](https://themefic.com/plugins/beaf/#label-change) for a quick preview.
 
-* **Shortcode Generator:** After your publish, a shortcode will generate so that you can publish the slider anywhere on your website.
+= Label Color Change =
 
-* **Support popular page builders:** BEAF is fully compatible with popular page builders like Elementor, WP Bakery, DIVI, Beaver etc. See the list below.
+You can easily change the color and background of each Label. [Click here](https://themefic.com/plugins/beaf/#color-change) for a quick preview.
+
+= Disable Overlay =
+
+You can disable the overlay from the options panel. [Click here](https://themefic.com/plugins/beaf/#no-overlay) for a quick preview.
+
+= Mouse Hover = 
+
+You can move slider on Mouse hover. [Click here](https://themefic.com/plugins/beaf/#mouse-hover) for a quick preview.
+
+= Image Alt tag = 
+
+You can add Alt tag on each images for Better SEO.
+
+= Easy-to-use Option Panel =
+
+BEAF has built in easy-to-use option panel. You can add or remove any options from this panel.
+
+= Shortcode Generator =
+
+After your publish, a shortcode will generate so that you can publish the slider anywhere on your website.
+
+= More Features =
+
+* **Support for Block Editor & popular page builders:** BEAF is fully compatible with Gutenberg & popular page builders like Elementor, Bricks WP Bakery, DIVI, Beaver etc. See the list below.
 
 * **Responsive and Touch Compatibility** : BEAF is fully responsive and also supports touch on mobile devices.
 
@@ -67,7 +133,9 @@ Here are the most important features of BEAF. If you need any further informatio
 
 * **Speed optimized:** Compatible with any lazy load plugins. It also works with WEBP images.
 
-* **SEO Friendly:** Support WP Image alt as image alt and title. Also, no custo
+* **Unlimited Slider:** You can create an unlimited number of slider
+
+* **SEO Friendly:** Support WP Image alt as image alt and title.
 
 * **Live Preview:** See the preview of the slider/gallery while editing
 
@@ -77,225 +145,207 @@ Here are the most important features of BEAF. If you need any further informatio
 
 <hr>
 
-<strong>Supported Page Builders : </strong>
+**Supported Page Builders :**
 
-* **Elementor Page Builder:** With our Elementor Addon, you can easily create before after elementor slider.
-* **WP Bakery / Visual Composer:** As we are shortcode based, you can easily create before after slider/gallery through WP Bakery / Visual Composer.
-* **Divi Page Builder:** As we are shortcode based, you can easily create before after slider/gallery through Divi Page Builder.
-* **Beaver Builder:** As we are shortcode based, you can easily create before after slider/gallery through Beaver Builder.
-* **Gutenberg / WP Default Block Editor:** As we are shortcode based, you can easily create before after slider/gallery through Gutenberg / WP Default Block Editor.
+* **Elementor before and after slider:** BEAF has built-in before after elementor addons for creating before and after slider with elementor.
+* **Bricks Builder:** Since BEAF uses shortcodes, you can effortlessly create Bricks Builder Before and After slider or gallery.
+* **WP Bakery / Visual Composer:** With BEAF’s shortcode functionality, creating a Before After slider in WP Bakery or Visual Composer is simple and quick.
+* **Divi Page Builder:** Thanks to our shortcode-based system, you can easily build Divi Before and After slider.
+* **Beaver Builder:** Using BEAF shortcodes, you can seamlessly create Beaver Builder Before-After slider.
+* **Gutenberg:** BEAF’s shortcode system allows you to easily create Gutenberg Before After slider or gallery.
 
 <hr>
 
 ### Pro Features
 
-There is also a pro version of this plugin. You will get more features and advantages on the pro version. Here are few feature of the Pro Version:
+You will get more features and advantages on the pro version. Here are few feature of the Pro Version:
 
-* All Free Features
-* **<a href="https://live.themefic.com/beaf/pro/#new-style">Additional layout</a>:** The Pro version includes 5 Additional Awesome looking Preview Styles.
+* 10 Preview Styles
+* Filterable Before – After Gallery
+* 3 Images Comparison Slider
+* Before After Video Slider
+* Watermark for Images
+* Single Image Slider
+* Titles, Description & Read More Button on Single Image BEAF, Gallery and Filterable Gallery
+* Custom Width – Height – Alignment
+* Auto Slider
+* On Scroll Slider
+* Change Read More text
+* Disable slider handle
 
-* **<a href="https://live.themefic.com/beaf/pro/#filtergallery">Filterable Before - After Gallery</a>:** Create 2 Columns, 3 Columns and 4 Columns Filterable Before After Gallery in WordPress with BEAF Pro. You can add as many 2-3-4 columns galleries as you want. The galleries can be combination of all the above mentioned Preview Styles & Single Image Styles. The color and padding of the filters can be edited from the options panel.
+= All Free Features =
+The Pro version includes all the features of the Free version (as described above). Plus:
 
-* **<a href="https://live.themefic.com/beaf/pro/#single-image">Single Image Slider</a>:** You can make slider using a single image.
+= 10 Preview Styles =
 
-* **Single Image Slider Effects:** The Single image has filter effects like <a href="https://live.themefic.com/beaf/pro/#grayscale">Grayscale</a>, <a href="https://live.themefic.com/beaf/pro/#blur">Blur</a>, <a href="https://live.themefic.com/beaf/pro/#saturate">Saturate</a>, <a href="https://live.themefic.com/beaf/pro/#sepia">Sepia</a> etc. The filter can be added on Before or After image.
+The Pro version includes 10 Additional Awesome looking Preview Styles. [Click here](https://themefic.com/plugins/beaf/pro/preview-styles) for a quick preview.
 
-* **<a href="https://live.themefic.com/beaf/pro/#single-image">Single Image Slider</a>:** You can make slider using a single image.
+= Filterable Before - After Gallery = 
 
-* **Custom Width - Height - Alignment:** Setup Custom Width - Height - Alignment for each slider.
+Create 2 Columns, 3 Columns and 4 Columns Filterable Before After Gallery in WordPress with BEAF Pro. The galleries can be combination of all the above mentioned Preview Styles & Single Image Styles. The color and padding of the filters can be edited from the options panel. [Click here](https://themefic.com/plugins/beaf/pro/filterable-gallery/) for a quick preview.
 
-* **Disable slider handle:** You can easily disable slider handle.
+= Three Images Comparison Slider =
 
-* Customizable handle color and width (Coming soon)
-* Define Any Initial Position for Your Slider (Coming soon)
-* Customizable Background 
-* Overlay Color (Normal Color and Linear/Radial Gradient) (Coming soon)
-* Compare more than two images (Coming soon)
+Create slider with 3 images. [Click here](https://themefic.com/plugins/beaf/pro/3-images-slider/) for a quick preview.
 
-> <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">View Pro Version</a></strong>
+= Before After Video Slider = 
 
-<strong>Premium Support</strong>
+Create slider with 2 different videos. [Click here](https://themefic.com/plugins/beaf/pro/video-slider/) for a quick preview.
 
-We provide full support on the WordPress.org forums. You can also post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group</a> or <a href="https://themefic.com/contact/">our website</a>. However, please note that, for free version's support/replies, there can be delays upto 24-48 hours. So, if you need urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
+= Image Watermark =
 
-<strong>Privacy Policy : </strong>
+Create slider with Watermark in Images. Fully Customizable based on available options. [Click here](https://themefic.com/plugins/beaf/pro/image-watermark) for a quick preview.
 
-This plugin doesn’t collect/store any user related information.
+= Single Image Slider =
 
-<strong>Credit:</strong>
+Create slider using a single image. The Single image has filter effects like [Grayscale](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#grayscale), [Blur](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#blur), [Saturate](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#saturate), [Sepia](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#sepia) etc. The filter can be added on Before or After image.
 
-BEAF is based on the famous <a href="https://zurb.com/playground/twentytwenty">TwentyTwenty</a> script that developed by Zurb team.
+= Titles, Description & Read More Button on Single Image = 
 
-<strong>Our Other Plugins</strong>
+You can add Title, Description & Read More button on [Single Image Slider](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#title), [Normal Gallery](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#image-gallery) and [Filterable Gallery](https://themefic.com/plugins/beaf/pro/before-after-with-single-image/#filterable-gallery).
 
-* <a href="https://wordpress.org/plugins/ultimate-addons-for-contact-form-7/">Ultimate Addons For Contact Form 7</a>
-* <a href="https://wordpress.org/plugins/instantio" target="_blank">Onepage / Direct Checkout for WooCommerce - Instantio</a>
-* <a href="https://wordpress.org/plugins/woosync-product-stock-synchronizer-for-woocommerce/">Syncfic - Product Stock Synchronizer for WooCommerce</a>
-* <a href="https://wordpress.org/plugins/wp-guidance-tutorial-for-beginners/">WP Guidance - Guideline/Tutorial for WordPress Beginners</a>
+= Custom Width - Height - Alignment =
 
+Setup Custom Width - Height - Alignment for each slider. [Click here](https://themefic.com/plugins/beaf/pro/width-height-alignment) for a quick preview.
+
+= Auto Slider =
+
+Slider will slide automatically. Options to add Pause on hover. [Click here](https://themefic.com/plugins/beaf/pro/auto-slider/) for a quick preview.
+
+= On Scroll Slider =
+
+Slider will slide on Scroll (based on User Scrolling). [Click here](https://themefic.com/plugins/beaf/pro/on-scroll-slider/) for a quick preview.
+
+= Disable slider handle = 
+
+You can easily disable the slider handle. [Click here](https://themefic.com/plugins/pro/common-options/#disable) for a quick preview.
+
+### Our Support
+
+Yes, we provide full support on the WordPress.org forums & [Our Website](https://portal.themefic.com/support/). You can also join our [BEAF Facebook Group](https://facebook.com/groups/beaf.wp) to stay informed with latest news and updatesc.  Check our [Support Policy](https://themefic.com/support-policy/).
+
+### Credit
+
+BEAF is based on the famous [TwentyTwenty](https://zurb.com/playground/twentytwenty) script that developed by Zurb team. Our icon is taken from [Iconfinder](https://iconfinder.com/).
+
+### How can I report security bugs?
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability](https://patchstack.com/database/vdp/beaf-before-and-after-gallery).
+
+###  Our Plugins
+
+* [Tourfic – Ultimate Hotel Booking, Travel Booking & Apartment Booking WordPress Plugin](https://wordpress.org/plugins/tourfic)
+* [Ultimate Addons For Contact Form 7](https://wordpress.org/plugins/ultimate-addons-for-contact-form-7/)
+* [Instantio – WooCommerce Quick Checkout | Floating Cart, Side Cart & Popup Cart](https://wordpress.org/plugins/instantio)
+* [Hydra Booking – All in One Appointment Scheduling and Booking Calendar Solution](https://wordpress.org/plugins/hydra-booking)
+* [Reviewfic – The Ultimate Testimonial Slider, Carousel, Grid Plugin](https://wordpress.org/plugins/reviewfic/)
+
+###  Our Themes
+
+* [Travelfic – Ultimate Travel Booking WordPress Theme](https://wordpress.org/themes/travelfic/)
+* [Ultimate Hotel Booking WordPress Theme](https://wordpress.org/themes/ultimate-hotel-booking/)
 
 == Installation ==
 
-1. Download and unzip the plugin. Upload the unzipped folder to the wp-contents/plugins folder of your WordPress installation.
-2. Active the plugin from the WordPress Plugins administration page.
-3. OR, Go to WP admin panel, click 'Plugins' -> 'Add new'. In the search input box, type 'BEAF - Before and After Gallery'.
-4. Install and activate the plugin.
+1. Download and unzip the plugin. Upload the unzipped folder to the wp-contents/plugins folder of your WordPress installation OR, Go to WP admin panel, click 'Plugins' -> 'Add new'. In the search input box, type 'BEAF'.
+2. Install and activate the plugin.
+3. Go to Dashboard -> Before and After Slider -> Add new and add your slider.
+3. Check our Documentation & YouTube videos for further instruction.
 
 == Frequently Asked Questions ==
 
+= How can I report security bugs? =
+
+You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability](https://patchstack.com/database/vdp/beaf-before-and-after-gallery).
+
 = What is Twenty Twenty Script? =
 
-TwentyTwenty is a script developed by Zurb team. If you want to highlight the differences between two images then this script is the best to use. TwentyTwenty, a visual diff tool, makes it easy to spot them! As per their description, it works by combining two images on top of each other.
+TwentyTwenty is a script developed by the Zurb team. If you want to highlight the differences between two images, this script is the ideal choice. TwentyTwenty, a visual diff tool, makes it easy to see the changes! As described by the developers, it works by layering two images on top of each other.
 
-= What is Before After Image? =
+= What is a Before After Image? =
 
-Image Before & After means comparing multiple images before and after situation. You can showcase how an image was before and how it is now. For example, in case of dental patient, a doctor can showcase how the patient’s teeth was before and how it is now after the treatment. More procisely, showing dental before after image.
+Before & After Images allow you to compare images side by side, showing the transformation from the original to the updated version. For example, in dentistry, a doctor can showcase a patient's teeth before treatment and after treatment status.
 
 = What is BEAF? =
 
-BEAF is a WordPress plugin to create WordPress Before After Slider. Want to show comparison of two images? This plugin helps you to easily create before and after image sliders or image gallery.
+BEAF is a WordPress plugin that allows you to create Before After Sliders. Want to visually compare two or 3 images? This plugin helps you easily build such sliders or galleries in WordPress.
 
-= How to create a before and after slider in WordPress? =
+= How to create an Image Before After Slider in WordPress? =
 
-If you want to create a slider to show before and after in WordPress, please check this <a href="https://youtu.be/MLkJ1jL-TZM" target="_blank">video</a></strong>. In this video, you will have idea how to add a before & after images comparison slider in your WordPress Website.
+To create a before and after image slider in WordPress, watch this[video](https://youtu.be/MLkJ1jL-TZM). It provides a step-by-step guide on how to add before and after image comparison sliders to your WordPress website.
 
-= Can we use BEAF for Elementor? =
+= Can we create Elementor before after image slider with BEAF? =
 
-Yes, you can. Open your elementor editor, search BEAF, you will find our addon. Just add it, select the gallery, that's it. You can also create elementor before and after slider using our Shortcode.
+Yes, you can! Open your Elementor editor, search for BEAF, and you will find our before and after slider elementor addon. Just add it, select the slider, and you’re set. You can also create Elementor before after sliders using our Shortcode.
 
 = How to install BEAF? =
 
-See the installation tab.
+Please refer to the installation tab for detailed instructions.
 
-= Is Free version fully free or there is a gap? =
+= Is the Free version really free, or are there limitations? =
 
-Yes, BEAF is fully free which is available on WordPress.org. This free version will always be free. It also has a pro version with additional features which you can purchase from our official website.
+Yes, BEAF is fully free and available on WordPress.org. The free version will always remain free. However, there is also a Pro version with additional features available for purchase on our official website.
 
-= Can I create before after gallery with BEAF? =
+= Can I create a Before and After Gallery with BEAF? =
 
-Yes, with BEAF you can create multi-columns before after gallery.
+Yes, BEAF allows you to create multi-column galleries with ease.
 
-= How to create a filterable before after gallery in WordPress? =
+= How to create a filterable Before and After Gallery in WordPress? =
 
-With <a href="https://live.themefic.com/beaf/pro/#filtergallery">BEAF Pro</a>: , you can easily do it. Create 2 Columns, 3 Columns and 4 Columns Filterable Before After Gallery in WordPress with BEAF Pro. You can add as many 2-3-4 columns galleries as you want. The galleries can be combination of all the above mentioned Preview Styles & Single Image Styles. The color and padding of the filters can be edited from the options panel.
+With [BEAF Pro](https://themefic.com/plugins/beaf/pro/filterable-gallery/), you can create 2-column, 3-column, or 4-column filterable galleries in WordPress. You can add as many galleries as needed, and they can be a combination of all available preview and single image styles. Filter colors and padding can also be customized through the options panel.
 
-= Is free version supported? =
+= How to create a Before and After Video Slider in WordPress? =
 
-Yes, We provide full support on the WordPress.org forums. You can also post questions or bug reports through our <a href="https://www.facebook.com/groups/themefic/" target="_blank">Facebook group!</a> or <a href="https://themefic.com/contact/">our website</a>. However, please note that, for free version's support/replies, there can be delays upto 24-48 hours. So, if you need urgent support, we recommend purchasing <strong><a href="https://live.themefic.com/beaf/pro" target="_blank">Pro Version</a></strong>.
+With [BEAF Pro](https://themefic.com/plugins/beaf/pro/video-slider/), you can create slider with 2 different videos.
 
-=  =
+= How to create a Before and After Image Slider in WooCommerce? =
 
+We offer a separate plugin for that, which is available [here](https://wordpress.org/plugins/before-after-for-woocommerce). This plugin allows you to create such sliders specifically for WooCommerce products.
+
+= Is the free version supported? =
+
+Yes, we provide full support on the WordPress.org forums & [Our Website](https://portal.themefic.com/support/). You can also join our [BEAF Facebook Group](https://facebook.com/groups/beaf.wp) to stay informed with latest news and updatesc.  Check our [Support Policy](https://themefic.com/support-policy/).
 
 == Screenshots ==
 
-1. Vertical & Horizontal Demo
-2. Gallery Generator
-3. Gallery Preview
+1. Multiple Layouts (Vertical & Horizontal)
+2. Slider Gallery Generator
+3. Gallery with Multiple Column Preview
 4. Change Before-After Label
-5. Disable Overlay
-6. Move Slider on Mouse Hover
-7. Change Before-After Label Background and Color
-8. Option Panel 1
-9. Option Panel 2
-10. Option Panel 3
-11. Elementor Addon
-
+5. On Hover & Click Slider Change
+6. Slider Title, Description & Button
+7. Shortcode for All Sliders
+8. Filterable Gallery Based on Categories
+9. Dedicated Option Panel (Content Settings)
+10. Dedicated Option Panel (Control Settings)
+11. Dedicated Option Panel (Design Settings)
+12. Page Builder Support
+13. 10 Different Preview Styles (Pro)
+14. 10 Different Preview Styles (Pro)
+15. Filterable Gallery View (Pro)
+16. 3 Image Slider (Pro)
+17. Video Slider (Pro)
+18. Titles, Description & Button (Pro)
+19. 4 Different Filters (Pro)
+20. Image Watermark (Pro)
 
 == Changelog ==
 
-= 3.3.0 - 09/06/2021 =
+= 4.7.23 – Nov 24, 2026 = 
+- Fix: Stored XSS vulnerability in slider orientation.
 
-- Added a Widget called BEAF Slider to display the slider in the sidebar.
-- Fixed Slider Preview page.
-- Enabled Live Preview
-- Removed BEAF Custom Post Type URL Generation for SEO Purpose.
-- Added title, description and Read more link for BEAF slider or gallery (Pro Version).
-- Updated Gallery Generator
+= 4.7.22 – Nov 15, 2026 = 
+- Improved: System stability and performance.
 
-= 3.2.1 - 13/05/2021 =
+= 4.7.21 – Sep 29, 2026 = 
+- Fixed: Resolved an issue causing the preloader to break.
+- Improved: Overall system stability and performance.
 
-- Check: WordPress 5.7.2 compatibility
+= 4.7.20 – Sep 10, 2026 =
+- Improved: Overall system stability and performance.
+- Improved: Plugin code structure and WordPress compatibility.
 
-= 3.2.0 - 29/04/2021 =
-
-- Added: Width-Height-Alignment for the Pro Feature
-- Fixed: Minor Styles Issues
-
-= 3.1.1 - 12/04/2021 =
-
-- Fixed: Minor Style Issues
-
-= 3.1.0 - 1/04/2021 =
-
-- Fixed: Compatiblity issues with BEAF Pro
-
-= 3.0.6 - 27/03/2021 =
-
-- Fixed: Minor Glitch
-
-= 3.0.5 - 20/03/2021 =
-
-- Fixed: Minor Style Issues
-
-= 3.0.4 - 12/03/2021 =
-
-- Check: WordPress 5.7 compatibility
-
-= 3.0.3 - 10/03/2021 =
-
-- Fixed: Known issues
-
-= 3.0.2 - 28/02/2021 =
-
-- Added: Max Upload Items for BEAF Gallery
-
-= 3.0.1 - 18/02/2021 =
-
-- Major Release: Version 3
-- Added: Before After Gallery
-- Fixed: CSS issue on Small image Slider
-
-= 2.2.3 - 10/01/2021 =
-
-- Added: Elementor Addon.
-
-= 2.1.1 - 26/12/2020 =
-
-- Added: New Premium Features
-
-= 2.0.3 - 15/12/2020 =
-
-- Check: WordPress 5.6 compatibility
-
-= 2.0.2 - 10/11/2020 =
-
-- Update: Live Preview URL
-
-= 2.0.1 - 09/11/2020 =
-
-- Fixed: Known issues
-
-= 2.0.0 - 02/11/2020 =
-
-- Major Release: Version 2
-- Added: New Options Panel
-
-= 1.0.4 - 17/10/2020 =
-
-- Fixed: Known Issues
-
-= 1.0.3 - 06/04/2020 =
-
-- Check: WordPress 5.4 compatibility
-
-= 1.0.2 - 03/03/2020 =
-
-- Fixed: A Major Bug
-
-= 1.0.1 - 02/02/2020 =
-
-- Updated core functions
-- Small bug fixing
+= Changelog Between 2020 - 2026 =
+Find them [here](https://themefic.com/plugins/beaf/#changelogs).
 
 = 1.0.0 - 29/01/2020 =
 
